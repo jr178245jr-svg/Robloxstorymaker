@@ -1235,7 +1235,7 @@
     {
      "on": "jax",
      "size": "medium",
-     "height": "ground",
+     "height": "chest",
      "az": 0,
      "at": "w9"
     }
