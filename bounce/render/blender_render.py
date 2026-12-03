@@ -65,6 +65,7 @@ scene.frame_start, scene.frame_end = 1, len(frames)
 if FR:
     a, b = FR.split("-")
     scene.frame_start, scene.frame_end = int(a), int(b)
+scene.frame_step = int(opt("--step", 1))          # >1: every Nth frame only (quick look-through stills)
 ee = scene.eevee
 ee.taa_render_samples = SAMPLES
 final = QUALITY == "final"

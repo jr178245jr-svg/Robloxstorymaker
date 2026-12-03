@@ -3,7 +3,7 @@
 Built for "population_212". Actors stand on the grass verge around the origin. Right behind them (y -6) stands a
 big green road sign on two posts: "WELCOME TO MAPLE HOLLOW" on top, a population line, and a lower white panel full
 of hand-written names. The population NUMBER is not built here: put it on the board with a plan "signs" entry at
-pos [2.6, -5.55, 6.1] (size 0.9) and swap it per beat (212 -> 211 -> 210 ...). Behind the sign runs the road
+pos [-4.0, -5.45, 6.2] (size 0.9; +x is screen-left) and swap it per beat (212 -> 211 -> 210 ...). Behind the sign runs the road
 (y -16), with houses and lit windows beyond it, street lamps and pines all around.
 
 Board face: x -8..8, z 3.2..10.6, front at y -5.7. Names panel: x -7.2..7.2, z 3.6..5.5.
@@ -41,7 +41,7 @@ def build(rng, lk):
     face = -5.62
     K.text("WELCOME TO", (0, face, 9.75), 0.85, "#ffffff")
     K.text("MAPLE HOLLOW", (0, face, 8.45), 1.55, "#ffffff")
-    K.text("POPULATION", (-2.6, face, 6.25), 1.0, "#ffffff")
+    K.text("POPULATION", (2.2, face, 6.25), 1.0, "#ffffff")       # screen-left (+x reads left from the camera)
     names = ["MIA  BEN  ZOE  DEX  IVY  MILO  NORA  THEO",
              "TESS  JAX  REMY  SKYE  ROSA  GARY  FOGG"]
     for k, row in enumerate(names):
