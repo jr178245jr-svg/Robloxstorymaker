@@ -43,6 +43,10 @@ KOKORO_FILES = {
 
 def edge(text, voice, speed, out_dir):
     import edge_tts
+    # The voice connects over a websocket (wss://), which only follows WSS_PROXY. Behind an HTTPS proxy
+    # (cloud sessions), reuse it so the voice can get out.
+    if os.environ.get("HTTPS_PROXY") and not os.environ.get("WSS_PROXY"):
+        os.environ["WSS_PROXY"] = os.environ["HTTPS_PROXY"]
     rate = "%+d%%" % round((speed - 1.0) * 100)
     path = os.path.join(out_dir, "vo_raw.mp3")
     asyncio.run(edge_tts.Communicate(text, voice, rate=rate).save(path))

@@ -68,3 +68,10 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 | `bounce/render/`, `bounce/render/setlib/` | sets (built-in and saved) |
 | `examples/demo/` | the smallest complete example (script.txt + plan.json) |
 | `assets/` | characters, set models, sounds, textures, fonts |
+
+## Cloud sessions (claude.ai/code)
+
+This copy also runs in a Claude Code cloud session. The environment's setup script installs Blender 5.3 (needs 5.x),
+a software graphics driver (no GPU) and the Python packages, so `python setup_check.py` should say ALL READY at once.
+Drawing runs on the CPU there, so it is slow: the 10 s demo takes about 25 minutes, so use `preview` before `final`
+and run long renders in the background. The free voice finds the session's proxy on its own.
