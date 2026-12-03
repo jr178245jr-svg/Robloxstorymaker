@@ -1,7 +1,7 @@
 # Picked LAST
 length: 44 s | words: 171
-rule: In this town, the last kid picked for teams sinks into the ground forever.
-loophole: if nobody's left standing on the ground, the captain counts as last -> Red and Nora get on the swings, so Jax sinks
+rule: In this town, the last kid picked sinks into the ground forever.
+loophole: if the last kid's feet leave the ground, the captain counts as last -> Nora gets on a swing, so Jax sinks
 cast: I (Red = red), Nora (best friend = nora), Jax (villain captain = jax), Ben, Theo, Kai, Zoe, Milo, Dex, the principal
 staging: scripts/picked-last.plan.json (copy to bounce/clips/picked_last/plan.json, then voice --target 44)
 score: 20/22
