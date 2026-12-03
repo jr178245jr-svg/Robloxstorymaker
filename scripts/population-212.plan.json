@@ -187,8 +187,8 @@
    "look": "day",
    "place": {
     "kai": [
-     5,
      -3,
+     3,
      0
     ]
    },
@@ -197,8 +197,8 @@
      "prop": "swing_set",
      "name": "swing",
      "pos": [
-      5,
       -3,
+      3,
       0
      ],
      "yaw": 0
@@ -313,9 +313,13 @@
     },
     {
      "at": "w3",
-     "on": "prop:mailbag",
+     "on": [
+      "me",
+      "prop:mailbag"
+     ],
      "size": "medium",
-     "height": "ground"
+     "height": "chest",
+     "az": 0
     },
     {
      "at": "w9",
@@ -662,9 +666,9 @@
    "set": "town_sign",
    "place": {
     "mayor": [
-     16,
-     -2,
-     90
+     13,
+     -13,
+     20
     ],
     "me": [
      -9.6,
@@ -740,7 +744,7 @@
      "at": "w0",
      "on": "mayor",
      "size": "medium",
-     "az": 20,
+     "az": 0,
      "follow": true
     },
     {
@@ -985,19 +989,19 @@
     "mayor": [
      9.4,
      -4.8,
-     120
+     150
     ],
     "me": [
-     -9.2,
-     -4.6,
-     -60
+     -6,
+     2.5,
+     -30
     ]
    },
    "do": [
     {
      "who": "mayor",
      "do": "turn",
-     "yaw": 70,
+     "yaw": 64,
      "at": "w2"
     },
     {
@@ -1010,8 +1014,8 @@
      "who": "mayor",
      "do": "point",
      "xy": [
-      -9.2,
-      -4.6
+      -6,
+      2.5
      ],
      "at": "w4"
     },
@@ -1039,12 +1043,18 @@
    "shots": [
     {
      "at": "w0",
+     "on": "me",
+     "size": "close",
+     "az": 0
+    },
+    {
+     "at": "w3",
      "on": "mayor",
      "size": "medium",
      "az": 0
     },
     {
-     "at": "w4",
+     "at": "w5",
      "on": "mayor",
      "size": "close",
      "az": 0
@@ -1060,14 +1070,14 @@
    "set": "town_sign",
    "place": {
     "me": [
-     -12,
-     0,
-     -90
+     6,
+     -3,
+     30
     ],
     "mayor": [
-     -18,
-     0,
-     -90
+     9.5,
+     -5.5,
+     30
     ]
    },
    "do": [
@@ -1075,8 +1085,8 @@
      "who": "me",
      "do": "run",
      "to": [
-      12,
-      0
+      -2,
+      8
      ],
      "at": 0
     },
@@ -1084,10 +1094,10 @@
      "who": "mayor",
      "do": "run",
      "to": [
-      6,
-      0
+      3.5,
+      3.5
      ],
-     "at": 0.15
+     "at": 0.35
     },
     {
      "who": "me",
@@ -1119,9 +1129,13 @@
    "shots": [
     {
      "at": 0,
-     "on": "me",
+     "on": [
+      "me",
+      "mayor"
+     ],
      "size": "wide",
      "az": 0,
+     "world_az": true,
      "follow": true
     }
    ],
@@ -1712,14 +1726,14 @@
    "set": "driveway",
    "place": {
     "mom": [
-     0,
-     -4.5,
-     0
+     -1.4,
+     -4,
+     -40
     ],
     "lily": [
-     0,
-     -1.8,
-     180
+     1.4,
+     -2.2,
+     130
     ],
     "me": [
      -7,
@@ -1918,8 +1932,8 @@
       "x": -4.0,
       "y": -5.8
      },
-     "size": "medium",
-     "height": "chest"
+     "size": "wide",
+     "height": "high"
     },
     {
      "at": "w12",
