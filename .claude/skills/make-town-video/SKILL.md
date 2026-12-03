@@ -97,6 +97,10 @@ python make_video.py final <name>
 
 Run it in the background if you can. If the computer struggles, set `"render_jobs": 1` in settings.json.
 
+Faster, smaller video: `python make_video.py final <name> --res 720p` takes about half the time of the default
+1080p and still looks good on phones. `--samples 12` (default 24) roughly halves it again, with slightly grainier
+shadows. If the user always wants 720p, set `"final_res": "720p"` in settings.json.
+
 ## 8. Done!
 
 - Tell them the file: `bounce/clips/<name>/out.mp4` (1080x1920, ready for YouTube Shorts / TikTok). Open the

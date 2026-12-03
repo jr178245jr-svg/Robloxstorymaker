@@ -192,6 +192,21 @@ def _render(a, extra):
     subprocess.run([sys.executable, os.path.join(B, "tools", "story_render.py"), d] + extra, check=True)
 
 
+RESOLUTIONS = {"720p": "720x1280", "1080p": "1080x1920"}
+
+
+def _final_args(a):
+    """Full-quality render settings: --res / --samples, else settings.json "final_res" / "final_samples"."""
+    import settings
+    cfg = settings.load()
+    res = a.res or cfg.get("final_res", "1080p")
+    if res not in RESOLUTIONS:
+        sys.exit("unknown size %r: use one of %s" % (res, ", ".join(RESOLUTIONS)))
+    samples = str(a.samples or cfg.get("final_samples", 24))
+    print("drawing at %s (%s), %s samples" % (res, RESOLUTIONS[res], samples))
+    return ["--res", RESOLUTIONS[res], "--samples", samples, "--quality", "final", "--jobs", a.jobs]
+
+
 def cmd_demo(a):
     """The test video: copies examples/demo into bounce/clips/demo, then voice, check and a quick render."""
     import shutil
@@ -208,7 +223,7 @@ def cmd_demo(a):
     cmd_check(a)
     print("3/3 drawing the video (about 1-5 minutes)...")
     if a.final:
-        _render(a, ["--res", "1080x1920", "--samples", "24", "--quality", "final", "--jobs", a.jobs])
+        _render(a, _final_args(a))
     else:
         _render(a, ["--res", "540x960", "--samples", "8", "--jobs", "4"])
     print()
@@ -238,7 +253,11 @@ def main():
     ap.add_argument("--target", type=float, default=89.0)
     ap.add_argument("--jobs", default=None)
     ap.add_argument("--redo", action="store_true", help="voice: make a new voice even if one exists")
-    ap.add_argument("--final", action="store_true", help="demo: full quality 1080x1920")
+    ap.add_argument("--final", action="store_true", help="demo: full quality (size from --res)")
+    ap.add_argument("--res", choices=sorted(RESOLUTIONS), default=None,
+                    help="final: 720p (faster, about half the time) or 1080p; default from settings.json final_res")
+    ap.add_argument("--samples", type=int, default=None,
+                    help="final: lighting smoothness (default 24; 12 is about twice as fast, slightly grainier)")
     a = ap.parse_args()
     if a.cmd == "cast":
         return cmd_cast()
@@ -260,7 +279,7 @@ def main():
         _render(a, ["--res", "540x960", "--samples", "8", "--jobs", "4"])
         subprocess.run([sys.executable, os.path.join(B, "tools", "frame_qc.py"), clip_dir(a.name)])
     elif a.cmd == "final":
-        _render(a, ["--res", "1080x1920", "--samples", "24", "--quality", "final", "--jobs", a.jobs])
+        _render(a, _final_args(a))
     elif a.cmd == "dub":
         cmd_dub(a)
     elif a.cmd == "post":

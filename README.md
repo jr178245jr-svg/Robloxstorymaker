@@ -84,7 +84,7 @@ python make_video.py new my_video --text "In this town, ..."
 python make_video.py voice my_video --target 30     narration + word timings
 python make_video.py check my_video                 fix every problem it lists
 python make_video.py preview my_video               quick look
-python make_video.py final my_video                 full quality
+python make_video.py final my_video                 full quality (add --res 720p: about twice as fast)
 ```
 
 How it works: `plan.json` says, for each sentence, where it happens, who stands where and what they do on which

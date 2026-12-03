@@ -38,7 +38,7 @@ python make_video.py new <name> --text "script..."   start a video
 python make_video.py voice <name> --target <sec>     narration (free voice by default) + word timings
 python make_video.py check <name>                    finds staging problems: fix every one
 python make_video.py preview <name>                  quick low-res render + contact sheets to look at
-python make_video.py final <name>                    full 1080x1920 -> bounce/clips/<name>/out.mp4
+python make_video.py final <name> [--res 720p]       full quality (1080p default) -> bounce/clips/<name>/out.mp4
 python new_character.py ...                          make a character (see CHARACTERS.md)
 ```
 
@@ -74,4 +74,6 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 This copy also runs in a Claude Code cloud session. The environment's setup script installs Blender 5.3 (needs 5.x),
 a software graphics driver (no GPU) and the Python packages, so `python setup_check.py` should say ALL READY at once.
 Drawing runs on the CPU there, so it is slow: the 10 s demo takes about 25 minutes, so use `preview` before `final`
-and run long renders in the background. The free voice finds the session's proxy on its own.
+and run long renders in the background. The free voice finds the session's proxy on its own. If the user asks
+for 720p (about half the time of 1080p), use `final <name> --res 720p`, or set "final_res": "720p" in settings.json
+to make it the default; `--samples 12` roughly halves the time again (slightly grainier shadows).
