@@ -367,6 +367,17 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **Cast**: `gary` (long grey beard) and `pizza_guy` (red cap, beard).
 - **Test**: `python bounce/run.py bounce/scenes/gktest.py ...` renders the Gatekeeper.
 
+### Town sign kit (population_212, 2026-12-03)
+
+- **Set** `town_sign` (saved in `render/setlib/`, night by default, `"look": "day"` for mornings): the green
+  "WELCOME TO MAPLE HOLLOW" road sign right behind the stage (board x -8..8, z 3.2..10.6, face at y -5.7), a
+  names panel along its bottom, the road behind it (y -16, counts as "street"), houses with lit windows beyond.
+- **The changing number:** a plan `"signs"` entry at `pos [3.4, -5.45, 6.2]`, size 0.9, swapped with `show`/`hide`
+  (212 -> 211 ...). Names written on the board: small signs at z 4.55 (x -4.5 / 0 / 4.5).
+- **Silent signs:** `"sfx": null` on a sign that is already up from the previous beat (no ding on every cut).
+- **Writing on the sign:** stand at a board edge (x -9.2, y -4.6, yaw -60) and use `draw` (no `on`).
+- **Checks:** `shot_check` no longer counts open frames (`swing_set`, `jungle_gym`) as blockers.
+
 ## 4. Render
 
 ```

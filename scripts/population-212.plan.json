@@ -1,0 +1,1937 @@
+{
+ "cast": {
+  "me": "red",
+  "ben": "ben",
+  "kai": "kai",
+  "mia": "mia",
+  "dex": "dex",
+  "lily": "lily",
+  "mom": "mom",
+  "grandma": "grandma",
+  "mayor": "mayor",
+  "theo": "theo"
+ },
+ "beats": [
+  {
+   "text": "In this town, every night, someone vanishes, and everyone forgets them.",
+   "set": "town_sign",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     -90
+    ],
+    "me": [
+     7,
+     2.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "run",
+     "to": [
+      1.5,
+      0.5
+     ],
+     "at": "w0",
+     "stop": false
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "terror",
+     "at": "w0"
+    },
+    {
+     "who": "ben",
+     "do": "vanish",
+     "at": "w6"
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w6+0.15"
+    }
+   ],
+   "signs": [
+    {
+     "text": "212",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": "ding"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "ben",
+     "size": "medium",
+     "height": "ground",
+     "az": 50,
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": "me",
+     "size": "close",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Everyone except me. The sign at the edge of town says 212. Then 211.",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     -3,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "me",
+     "do": "point",
+     "xy": [
+      3.4,
+      -5.5
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w12"
+    }
+   ],
+   "signs": [
+    {
+     "text": "212",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": "ding",
+     "hide": "w12"
+    },
+    {
+     "text": "211",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": "w12",
+     "color": "#facc15",
+     "sfx": "ding"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "me",
+     "size": "close",
+     "az": 15
+    },
+    {
+     "at": "w3",
+     "on": {
+      "x": 0,
+      "y": -5.8
+     },
+     "size": "wide",
+     "height": "chest"
+    },
+    {
+     "at": "w12",
+     "on": {
+      "x": 3.4,
+      "y": -5.8
+     },
+     "size": "medium",
+     "height": "high"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Yesterday, Kai was on the swing. Today, the swing is swinging by itself.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "kai": [
+     5,
+     -3,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "swing_set",
+     "name": "swing",
+     "pos": [
+      5,
+      -3,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "sit",
+     "on": "swing1",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "vanish",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "kai",
+     "size": "medium",
+     "az": 25
+    },
+    {
+     "at": "w6",
+     "on": "prop:swing",
+     "size": "medium",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Nobody even blinked. Mr. Fogg's mailbag sat on the sidewalk for a week.",
+   "set": "school_front",
+   "place": {
+    "me": [
+     -4,
+     1.5,
+     -30
+    ],
+    "mia": [
+     5,
+     0.5,
+     15
+    ],
+    "dex": [
+     8.5,
+     1.0,
+     -15
+    ]
+   },
+   "props": [
+    {
+     "prop": "mailbag",
+     "name": "mailbag",
+     "pos": [
+      1,
+      2.5,
+      0
+     ],
+     "yaw": 30
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "point",
+     "xy": [
+      1,
+      2.5
+     ],
+     "at": "w6",
+     "face": "worried"
+    }
+   ],
+   "not_shown": {
+    "sat": "the mailbag sat there (no one sits)"
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "mia",
+      "dex"
+     ],
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "prop:mailbag",
+     "size": "medium",
+     "height": "ground"
+    },
+    {
+     "at": "w9",
+     "on": "me",
+     "size": "medium",
+     "az": 20
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Then one morning, my little sister Lily's bed was empty. I screamed.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -1.5,
+     0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "point",
+     "xy": [
+      -8,
+      -3
+     ],
+     "at": "w7"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "scream",
+     "at": "w10"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": {
+      "x": -8,
+      "y": -3
+     },
+     "size": "wide",
+     "height": "chest"
+    },
+    {
+     "at": "w10",
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mom just poured my cereal. \"What sister?\" she said.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     3,
+     -1.5,
+     0
+    ],
+    "me": [
+     -4,
+     -10,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "name": "cereal",
+     "on": "dining_table",
+     "x": -2
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "soda",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "neutral",
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "mom",
+      "prop:cereal"
+     ],
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "mom",
+     "size": "close",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But Grandma always told me one weird thing.",
+   "set": "driveway",
+   "place": {
+    "grandma": [
+     2,
+     -2,
+     -40
+    ],
+    "me": [
+     -2.5,
+     -1,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "think",
+     "face": "sus",
+     "at": "w1"
+    },
+    {
+     "who": "grandma",
+     "do": "point",
+     "xy": [
+      -2.5,
+      -1
+     ],
+     "at": "w5",
+     "face": "talk"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "grandma",
+     "size": "medium",
+     "az": 10
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "If your name is written on the town sign, you can't be forgotten.",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     -6,
+     1.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "point",
+     "xy": [
+      0,
+      -5.5
+     ],
+     "at": "w5",
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "211",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null
+    },
+    {
+     "text": "NAMES",
+     "pos": [
+      -4.5,
+      -5.4,
+      4.55
+     ],
+     "size": 0.6,
+     "show": "w3",
+     "color": "#facc15",
+     "sfx": "sparkle"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": {
+      "x": 0,
+      "y": -5.8
+     },
+     "size": "wide",
+     "height": "chest"
+    },
+    {
+     "at": "w9",
+     "on": "me",
+     "size": "close",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So that night, I hid behind the sign. It was freezing. I didn't blink.",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     -9.6,
+     -7.2,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "cover",
+     "face": "teary",
+     "at": "w8"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w11"
+    }
+   ],
+   "signs": [
+    {
+     "text": "211",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "me",
+     "size": "wide",
+     "az": 30
+    },
+    {
+     "at": "w8",
+     "on": "me",
+     "size": "medium",
+     "az": 10
+    },
+    {
+     "at": "w11",
+     "on": "me",
+     "size": "xclose",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "At midnight, the mayor crept up and rubbed a name off. The number flicked to 210.",
+   "set": "town_sign",
+   "place": {
+    "mayor": [
+     16,
+     -2,
+     90
+    ],
+    "me": [
+     -9.6,
+     -7.2,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "walk",
+     "to": [
+      9.4,
+      -4.8
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "evil",
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "turn",
+     "yaw": 50,
+     "at": "w7-0.3"
+    },
+    {
+     "who": "mayor",
+     "do": "loop",
+     "kind": "scrub",
+     "at": "w7",
+     "until": "w11"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w12"
+    }
+   ],
+   "signs": [
+    {
+     "text": "211",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null,
+     "hide": "w13"
+    },
+    {
+     "text": "210",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": "w13",
+     "color": "#facc15",
+     "sfx": "ding"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mayor",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": "mayor",
+     "size": "medium",
+     "az": 10
+    },
+    {
+     "at": "w11",
+     "on": {
+      "x": 3.4,
+      "y": -5.8
+     },
+     "size": "medium",
+     "height": "high"
+    },
+    {
+     "at": "w14",
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Down the street, a kid blinked away. It was him the whole time.",
+   "set": "town_sign",
+   "place": {
+    "dex": [
+     14,
+     -13,
+     0
+    ],
+    "mayor": [
+     9.4,
+     -4.8,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "vanish",
+     "at": "w5"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "smug",
+     "at": "w6"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w7"
+    }
+   ],
+   "signs": [
+    {
+     "text": "210",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "dex",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "mayor",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I grabbed a marker and wrote Lily's name back on. Then Kai. Then everyone I could remember.",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     -9.2,
+     -4.6,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "marker",
+     "at": "w1",
+     "until": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "draw",
+     "at": "w4",
+     "until": "w16+0.4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "210",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null,
+     "hide": "w7"
+    },
+    {
+     "text": "211",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": "w7",
+     "color": "#facc15",
+     "sfx": "ding",
+     "hide": "w11"
+    },
+    {
+     "text": "212",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": "w11",
+     "color": "#facc15",
+     "sfx": "ding"
+    },
+    {
+     "text": "LILY",
+     "pos": [
+      -4.5,
+      -5.4,
+      4.55
+     ],
+     "size": 0.6,
+     "show": "w6",
+     "color": "#38bdf8",
+     "sfx": "sparkle"
+    },
+    {
+     "text": "KAI",
+     "pos": [
+      0.0,
+      -5.4,
+      4.55
+     ],
+     "size": 0.6,
+     "show": "w11",
+     "color": "#38bdf8",
+     "sfx": "sparkle"
+    },
+    {
+     "text": "MIA",
+     "pos": [
+      4.5,
+      -5.4,
+      4.55
+     ],
+     "size": 0.6,
+     "show": "w14",
+     "color": "#38bdf8",
+     "sfx": "sparkle"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "me",
+     "size": "medium",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": {
+      "x": -2,
+      "y": -5.8
+     },
+     "size": "medium",
+     "height": "chest"
+    },
+    {
+     "at": "w12",
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The mayor spun around. \"Who's still awake?\"",
+   "set": "town_sign",
+   "place": {
+    "mayor": [
+     9.4,
+     -4.8,
+     120
+    ],
+    "me": [
+     -9.2,
+     -4.6,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "turn",
+     "yaw": 70,
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "furious",
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "xy": [
+      -9.2,
+      -4.6
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "212",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mayor",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "mayor",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He chased me around and around the sign.",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     -12,
+     0,
+     -90
+    ],
+    "mayor": [
+     -18,
+     0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "run",
+     "to": [
+      12,
+      0
+     ],
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "run",
+     "to": [
+      6,
+      0
+     ],
+     "at": 0.15
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "212",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He rubbed. I wrote. He rubbed. I wrote.",
+   "set": "town_sign",
+   "place": {
+    "mayor": [
+     9.4,
+     -4.8,
+     50
+    ],
+    "me": [
+     -9.2,
+     -4.6,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "loop",
+     "kind": "scrub",
+     "at": "w0",
+     "until": "w2"
+    },
+    {
+     "who": "me",
+     "do": "draw",
+     "at": "w2",
+     "until": "w4"
+    },
+    {
+     "who": "mayor",
+     "do": "loop",
+     "kind": "scrub",
+     "at": "w4",
+     "until": "w6"
+    },
+    {
+     "who": "me",
+     "do": "draw",
+     "at": "w6",
+     "until": "w7+0.3"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "212",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null,
+     "hide": "w1"
+    },
+    {
+     "text": "211",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": "w1",
+     "color": "#facc15",
+     "sfx": "ding",
+     "hide": "w3"
+    },
+    {
+     "text": "212",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": "w3",
+     "color": "#facc15",
+     "sfx": "ding",
+     "hide": "w5"
+    },
+    {
+     "text": "211",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": "w5",
+     "color": "#facc15",
+     "sfx": "ding",
+     "hide": "w7"
+    },
+    {
+     "text": "212",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": "w7",
+     "color": "#facc15",
+     "sfx": "ding"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mayor",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "me",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "mayor",
+     "size": "close",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My marker was running out. That's when I realized his name wasn't on the sign.",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     -6,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "marker",
+     "at": 0,
+     "until": "w13+0.3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "me",
+     "do": "point",
+     "xy": [
+      0,
+      -5.5
+     ],
+     "at": "w12"
+    }
+   ],
+   "signs": [
+    {
+     "text": "212",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null
+    }
+   ],
+   "not_shown": {
+    "running": "the marker is running out of ink (nobody runs)"
+   },
+   "shots": [
+    {
+     "at": "w0",
+     "on": "me",
+     "size": "close",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": {
+      "x": 0,
+      "y": -5.8
+     },
+     "size": "wide",
+     "height": "chest"
+    },
+    {
+     "at": "w9",
+     "on": "me",
+     "size": "xclose",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I wrote it. Mayor Grimley. Then I crossed it out.",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     -9.2,
+     -4.6,
+     -60
+    ],
+    "mayor": [
+     11,
+     -1,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "draw",
+     "at": "w1",
+     "until": "w6"
+    },
+    {
+     "who": "me",
+     "do": "draw",
+     "at": "w7",
+     "until": "w10+0.3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": "w8"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "212",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null
+    },
+    {
+     "text": "GRIMLEY",
+     "pos": [
+      0.0,
+      -5.4,
+      4.55
+     ],
+     "size": 0.6,
+     "show": "w4",
+     "color": "#facc15",
+     "sfx": "sparkle",
+     "hide": "w9"
+    },
+    {
+     "text": "X GRIMLEY X",
+     "pos": [
+      0.0,
+      -5.4,
+      4.55
+     ],
+     "size": 0.6,
+     "show": "w9",
+     "color": "#ef4444",
+     "sfx": "sparkle"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "me",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": {
+      "x": 0,
+      "y": -5.8
+     },
+     "size": "medium",
+     "height": "chest"
+    },
+    {
+     "at": "w9",
+     "on": "mayor",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Poof. He was gone.",
+   "set": "town_sign",
+   "place": {
+    "mayor": [
+     11,
+     -1,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "vanish",
+     "at": "w0+0.1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "212",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "One by one, every name I wrote began to glow.",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     -3,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "212",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null
+    },
+    {
+     "text": "LILY",
+     "pos": [
+      -4.5,
+      -5.4,
+      4.55
+     ],
+     "size": 0.6,
+     "show": "w2",
+     "color": "#4ade80",
+     "sfx": "sparkle"
+    },
+    {
+     "text": "KAI",
+     "pos": [
+      0.0,
+      -5.4,
+      4.55
+     ],
+     "size": 0.6,
+     "show": "w3",
+     "color": "#4ade80",
+     "sfx": "sparkle"
+    },
+    {
+     "text": "MIA",
+     "pos": [
+      4.5,
+      -5.4,
+      4.55
+     ],
+     "size": 0.6,
+     "show": "w4",
+     "color": "#4ade80",
+     "sfx": "sparkle"
+    },
+    {
+     "text": "DEX",
+     "pos": [
+      -4.5,
+      -5.4,
+      3.3
+     ],
+     "size": 0.6,
+     "show": "w6",
+     "color": "#4ade80",
+     "sfx": "sparkle"
+    },
+    {
+     "text": "BEN",
+     "pos": [
+      0.0,
+      -5.4,
+      3.3
+     ],
+     "size": 0.6,
+     "show": "w7",
+     "color": "#4ade80",
+     "sfx": "sparkle"
+    },
+    {
+     "text": "FOGG",
+     "pos": [
+      4.5,
+      -5.4,
+      3.3
+     ],
+     "size": 0.6,
+     "show": "w8",
+     "color": "#4ade80",
+     "sfx": "sparkle"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -5.8
+     },
+     "size": "wide",
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The next morning, Lily ran through the front door in her pajamas.",
+   "set": "driveway",
+   "place": {
+    "lily": [
+     16,
+     -27.5,
+     0
+    ],
+    "me": [
+     -3,
+     -2,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "run",
+     "to": [
+      3,
+      -4
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "wide",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "not_shown": {
+    "pajamas": "her normal clothes (no pajama outfit in the cast)"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mom hugged her like she'd never forgotten.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     0,
+     -4.5,
+     0
+    ],
+    "lily": [
+     0,
+     -1.8,
+     180
+    ],
+    "me": [
+     -7,
+     1,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hug",
+     "to": "lily",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "teary",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Everyone came back. The sign said 213.",
+   "set": "town_sign",
+   "look": "day",
+   "place": {
+    "me": [
+     0,
+     3,
+     0
+    ]
+   },
+   "followers": [
+    {
+     "leader": "me",
+     "n": 12,
+     "cols": 4,
+     "gap": 3.8,
+     "back": 3.0,
+     "row": 3.6,
+     "appear": "w0",
+     "appear_step": 0.04
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "212",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null,
+     "hide": "w6"
+    },
+    {
+     "text": "213",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": "w6",
+     "color": "#facc15",
+     "sfx": "ding"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": {
+      "x": 3.4,
+      "y": -5.8
+     },
+     "size": "medium",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But I counted everyone in town. There are only 212 of us. So who's the extra one?",
+   "set": "town_sign",
+   "look": "day",
+   "place": {
+    "me": [
+     8,
+     4,
+     60
+    ],
+    "theo": [
+     -6,
+     0.5,
+     0
+    ]
+   },
+   "followers": [
+    {
+     "leader": "theo",
+     "n": 12,
+     "cols": 4,
+     "gap": 3.8,
+     "back": 3.0,
+     "row": 3.6
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "point",
+     "xy": [
+      -6,
+      0
+     ],
+     "at": "w2",
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w10"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "evil",
+     "at": "w13"
+    }
+   ],
+   "signs": [
+    {
+     "text": "213",
+     "pos": [
+      3.4,
+      -5.45,
+      6.2
+     ],
+     "size": 0.9,
+     "show": 0.0,
+     "color": "#facc15",
+     "sfx": null
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": {
+      "x": 3.4,
+      "y": -5.8
+     },
+     "size": "medium",
+     "height": "chest"
+    },
+    {
+     "at": "w12",
+     "on": "theo",
+     "size": "xclose",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

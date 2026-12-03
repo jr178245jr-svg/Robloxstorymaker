@@ -1,0 +1,10 @@
+{
+  "use": "edge of town, the town welcome sign, population sign, road out of town, at night by default (population_212)",
+  "look": "night",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [-18, -4, 18, 10],
+  "regions": [[[-900, -22, 900, -10], "concrete"]],
+  "lanes": [[-70, 6, 70, 6]],
+  "spots": [[-14, 8, 200], [15, 9, 160]]
+}

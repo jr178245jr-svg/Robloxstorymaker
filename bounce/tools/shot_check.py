@@ -80,10 +80,15 @@ def _visible_prop(p, t):
     return vis
 
 
+OPEN_FRAMES = ("swing_set", "jungle_gym")
+
+
 def _prop_boxes(S, t):
     out = []
     for p in S.props:
         if p.get("kind") in ("box", "lib") and _visible_prop(p, t):
+            if p.get("prop") in OPEN_FRAMES:   # open frames (bars and chains): the lens sees through them
+                continue
             x, y, z, yaw = _prop_at(p, t)
             sx, sy, sz = p["size"]
             if abs(((yaw + 45) % 180) - 45) > 45:          # turned ~90 deg: swap the footprint
