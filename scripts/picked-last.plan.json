@@ -1189,7 +1189,7 @@
     {
      "who": "jax",
      "do": "sink",
-     "to": 4.6,
+     "to": 3.7,
      "dur": 0.6,
      "slam": true,
      "at": "w9"
