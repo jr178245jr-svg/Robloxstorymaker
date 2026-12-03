@@ -1178,33 +1178,33 @@
      "who": "jax",
      "do": "sink",
      "to": 1.6,
-     "at": "w1"
+     "at": "w2"
     },
     {
      "who": "jax",
      "do": "sink",
      "to": 2.6,
-     "at": "w4"
+     "at": "w5"
     },
     {
      "who": "jax",
      "do": "sink",
      "to": 3.7,
-     "dur": 0.6,
+     "dur": 0.4,
      "slam": true,
-     "at": "w9"
+     "at": "w7"
     },
     {
      "who": "nora",
      "do": "face",
      "face": "joy",
-     "at": "w7"
+     "at": "w6"
     },
     {
      "who": "red",
      "do": "face",
      "face": "smug",
-     "at": "w7"
+     "at": "w6"
     }
    ],
    "shots": [
@@ -1220,24 +1220,14 @@
      "size": "close",
      "height": "chest",
      "az": 0,
-     "at": "w4"
-    },
-    {
-     "on": [
-      "nora",
-      "red"
-     ],
-     "size": "medium",
-     "height": "chest",
-     "az": 0,
-     "at": "w7"
+     "at": "w3"
     },
     {
      "on": "jax",
-     "size": "medium",
+     "size": "close",
      "height": "chest",
-     "az": 0,
-     "at": "w9"
+     "az": 15,
+     "at": "w6"
     }
    ],
    "life": [
