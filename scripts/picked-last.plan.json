@@ -344,6 +344,39 @@
      "at": "w12"
     }
    ],
+   "shots": [
+    {
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w3"
+    },
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    },
+    {
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w10"
+    }
+   ],
    "life": [
     1,
     1
@@ -432,14 +465,14 @@
      0
     ],
     "zoe": [
-     -4,
-     2,
-     35
+     -2.5,
+     2.5,
+     10
     ],
     "kai": [
-     4,
-     2,
-     -35
+     2.5,
+     2.5,
+     -10
     ]
    },
    "do": [
@@ -459,6 +492,25 @@
      "who": "red",
      "do": "face",
      "face": "angry",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "zoe",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
      "at": "w2"
     }
    ],
@@ -811,11 +863,9 @@
     {
      "on": [
       "zoe",
-      "kai",
-      "milo",
-      "dex"
+      "kai"
      ],
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "az": 0,
      "at": 0
@@ -859,12 +909,26 @@
     },
     {
      "who": "red",
-     "do": "point",
-     "xy": [
-      0,
-      6
-     ],
+     "do": "pose",
+     "pose": "ta-da",
+     "face": "joy",
      "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
     }
    ],
    "life": [
