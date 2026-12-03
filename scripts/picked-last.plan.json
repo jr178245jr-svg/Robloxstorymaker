@@ -1,0 +1,1185 @@
+{
+ "cast": {
+  "kai": "kai",
+  "jax": "jax",
+  "zoe": "zoe",
+  "ben": "ben",
+  "red": "red",
+  "theo": "theo",
+  "nora": "nora",
+  "principal": "principal",
+  "milo": "milo",
+  "dex": "dex"
+ },
+ "beats": [
+  {
+   "text": "In this town, the last kid picked sinks into the ground. Forever.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ],
+    "jax": [
+     -6,
+     1.5,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "sink",
+     "to": 1.3,
+     "slam": true,
+     "at": 0.05
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "scream",
+     "at": 0.05
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      0,
+      0.5
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "to": 4.6,
+     "dur": 0.8,
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "jax",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": "w4"
+    },
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w8"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Ben got picked last once. Now he's just a hat.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0,
+     4.6
+    ],
+    "red": [
+     -3.5,
+     -1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "look",
+     "turn": 10,
+     "nod": 25,
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "red",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w4"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Theo got picked last on Tuesday. We still hear him sneezing.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "theo": [
+     0,
+     0.5,
+     0,
+     3.9
+    ],
+    "nora": [
+     4,
+     2,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "nod",
+     "at": "w10"
+    },
+    {
+     "who": "theo",
+     "do": "sfx",
+     "name": "boing",
+     "gain": 0.3,
+     "at": "w10"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "sad",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "Even the principal checks his shoes at recess.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "look",
+     "nod": 30,
+     "at": "w3"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "I'm Red, the slowest kid at recess.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "red": [
+     -1,
+     -5,
+     10
+    ],
+    "milo": [
+     -14,
+     -9,
+     -90
+    ],
+    "dex": [
+     -16,
+     -11.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "to": [
+      0,
+      1
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w3"
+    },
+    {
+     "who": "milo",
+     "do": "run",
+     "to": [
+      14,
+      -9
+     ],
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "run",
+     "to": [
+      14,
+      -11.5
+     ],
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true,
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I always get picked second to last. Right before my best friend, Nora.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "red": [
+     -1.8,
+     0.5,
+     15
+    ],
+    "nora": [
+     1.8,
+     0.5,
+     -15
+    ],
+    "jax": [
+     -8,
+     2.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      -1.8,
+      0.5
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w4"
+    },
+    {
+     "who": "nora",
+     "do": "wave",
+     "at": "w12"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "sad",
+     "at": "w12"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "Fun fact: if the last kid's feet leave the ground, the captain counts as last instead.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": "w10"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FUN FACT",
+     "over": "red",
+     "show": "w0",
+     "z": 7.2
+    }
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": 15,
+     "at": "w5"
+    },
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w9"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Nobody ever believed me.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     -4,
+     2,
+     35
+    ],
+    "kai": [
+     4,
+     2,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "angry",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Today, Jax was captain. He picked every kid. Then me.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "jax": [
+     -6,
+     1.5,
+     35
+    ],
+    "zoe": [
+     -1,
+     0.5,
+     -5
+    ],
+    "kai": [
+     2.8,
+     0.5,
+     -10
+    ],
+    "milo": [
+     6.6,
+     0.5,
+     -15
+    ],
+    "red": [
+     10.4,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      2.8,
+      0.5
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "zoe",
+     "do": "nod",
+     "at": "w5"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "nod",
+     "at": "w6"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "milo",
+     "do": "nod",
+     "at": "w7"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w9"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "zoe",
+      "kai",
+      "milo"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    },
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nora was the only one left. Jax smirked.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ],
+    "jax": [
+     -6,
+     -2,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "turn": 25,
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Her sneakers started sinking. Then her knees. Then her belly.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "sink",
+     "to": 0.7,
+     "at": "w3"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "nora",
+     "do": "sink",
+     "to": 1.6,
+     "at": "w6"
+    },
+    {
+     "who": "nora",
+     "do": "sink",
+     "to": 2.6,
+     "at": "w9"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "scream",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She grabbed my hand and screamed.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     10,
+     2.6
+    ],
+    "red": [
+     -5.2,
+     1.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      0,
+      0.5
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "scream",
+     "at": "w5"
+    },
+    {
+     "who": "nora",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The whole team just watched. Jax just laughed.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "jax": [
+     0,
+     1.5,
+     0
+    ],
+    "zoe": [
+     -5,
+     -1,
+     15
+    ],
+    "kai": [
+     5,
+     -1,
+     -15
+    ],
+    "milo": [
+     -8.5,
+     -2.5,
+     20
+    ],
+    "dex": [
+     8.5,
+     -2.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "zoe",
+      "kai",
+      "milo",
+      "dex"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That's when I remembered the fun fact.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      0,
+      6
+     ],
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I yanked her out, and we ran for the swings.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "nora": [
+     -3,
+     0.5,
+     0,
+     2.6
+    ],
+    "red": [
+     -7.5,
+     2.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pop",
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      6,
+      -1.5
+     ],
+     "at": "w6"
+    },
+    {
+     "who": "nora",
+     "do": "run",
+     "to": [
+      9,
+      1.5
+     ],
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "swing_set",
+     "name": "swing",
+     "pos": [
+      15,
+      -3,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "nora",
+      "prop:swing"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -60,
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She jumped on. Feet up. Higher. Higher. Her feet never touched the ground.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "nora": [
+     -2.2,
+     2.5,
+     0
+    ],
+    "red": [
+     5,
+     2.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "sit",
+     "on": "swing1",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "swing_set",
+     "name": "swing",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "nora",
+      "prop:swing"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "nora",
+      "prop:swing"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    },
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Jax looked down. His sneakers were sinking.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "look",
+     "nod": 30,
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 0.7,
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then his knees. Then his belly. Now he's just a hat.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0,
+     0.7
+    ],
+    "nora": [
+     -6,
+     -3,
+     10
+    ],
+    "red": [
+     6,
+     -3,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 1.6,
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 2.6,
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 4.6,
+     "dur": 0.6,
+     "slam": true,
+     "at": "w9"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    },
+    {
+     "on": [
+      "nora",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w7"
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,12 +1,13 @@
 # Picked LAST
-length: 30 s | words: 125
+length: 44 s | words: 171
 rule: In this town, the last kid picked for teams sinks into the ground forever.
 loophole: if nobody's left standing on the ground, the captain counts as last -> Red and Nora get on the swings, so Jax sinks
-cast: I (Red = red), Nora (best friend = nora), Jax (villain captain = jax), Ben (ben), Theo (theo)
+cast: I (Red = red), Nora (best friend = nora), Jax (villain captain = jax), Ben, Theo, Kai, Zoe, Milo, Dex, the principal
+staging: scripts/picked-last.plan.json (copy to bounce/clips/picked_last/plan.json, then voice --target 44)
 score: 20/22
 
 ## Script
-In this town, the last kid picked sinks into the ground. Forever. Ben got picked last once. Now he's just a hat. Theo got picked last on Tuesday. We still hear him sneezing. I'm Red, the slowest kid at recess. I always get picked second to last. Right before my best friend, Nora. Fun fact: if nobody's left standing on the ground, the captain counts as last. Today, Jax was captain. He picked every kid. Except me and Nora. Nora's sneakers started sinking. Then her knees. Then her belly. Jax just laughed. That's when I remembered the fun fact. I grabbed Nora's hand and ran for the swings. Feet up. Higher. Higher. Nobody was left on the ground. Except Jax. Now he's just a hat.
+In this town, the last kid picked sinks into the ground. Forever. Ben got picked last once. Now he's just a hat. Theo got picked last on Tuesday. We still hear him sneezing. Even the principal checks his shoes at recess. I'm Red, the slowest kid at recess. I always get picked second to last. Right before my best friend, Nora. Fun fact: if the last kid's feet leave the ground, the captain counts as last instead. Nobody ever believed me. Today, Jax was captain. He picked every kid. Then me. Nora was the only one left. Jax smirked. Her sneakers started sinking. Then her knees. Then her belly. She grabbed my hand and screamed. The whole team just watched. Jax just laughed. That's when I remembered the fun fact. I yanked her out, and we ran for the swings. She jumped on. Feet up. Higher. Higher. Her feet never touched the ground. Jax looked down. His sneakers were sinking. Then his knees. Then his belly. Now he's just a hat.
 
 ## Pictures
 | sentence | objects | places | actions | engine has it? |
