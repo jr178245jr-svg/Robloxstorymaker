@@ -1764,9 +1764,12 @@
    "shots": [
     {
      "at": 0,
-     "on": "mom",
+     "on": [
+      "mom",
+      "lily"
+     ],
      "size": "medium",
-     "az": 0
+     "az": 55
     }
    ],
    "life": [
