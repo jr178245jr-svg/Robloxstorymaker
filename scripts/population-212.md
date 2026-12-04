@@ -27,3 +27,11 @@ In this town, every night, someone vanishes, and everyone forgets them. Everyone
 | names glow | sign | town sign | glowing sign | yes |
 | Lily runs in, Mom hugs | | driveway | run, hug | yes |
 | sign says 213 / only 212 of us | sign, crowd | town sign | crowd | yes |
+
+## Posting
+
+**Title:** In this town, the sign knows when someone disappears 😳 #shorts
+
+**Caption:** The population sign in Maple Hollow always says 212. When someone vanishes, the number drops... so I started writing the names back 😬 Wait for the ending 👀 Who's the 213th? 👇
+
+**Hashtags:** #shorts #roblox #inthistown #robloxstory #robloxedit #storytime #mystery #plottwist #animation #fyp
