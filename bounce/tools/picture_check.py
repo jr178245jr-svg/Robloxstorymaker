@@ -72,7 +72,7 @@ def _evidence(b):
         ev.add("creature:" + style.partition(":")[0])
         if tk.get("walk"):                               # a creature walking counts as walking (the Gatekeeper)
             ev.update({"verb:walk", "verb:run"} if tk.get("speed", 5.5) > 7 else {"verb:walk"})
-        if style.partition(":")[0] in ("beetle", "ladybug", "firefly", "cootie", "queen"):  # (dog is not a bug)
+        if style.partition(":")[0] in ("beetle", "ladybug", "firefly", "cootie", "queen", "wishbug"):  # (dog is not a bug)
             ev.add("creature:bug")
     if b.get("bus") is not None:
         ev.add("bus")

@@ -30,13 +30,13 @@
    "turkeys": [
     {
      "id": "wb",
-     "style": "queen",
+     "style": "wishbug",
      "at": [
       0,
       -10,
       0
      ],
-     "scale": 4.0,
+     "scale": 3.1,
      "z_keys": [
       [
        0,
@@ -120,13 +120,13 @@
    "turkeys": [
     {
      "id": "wb",
-     "style": "queen",
+     "style": "wishbug",
      "at": [
       0,
       -10,
       0
      ],
-     "scale": 4.0,
+     "scale": 3.1,
      "z_keys": [
       [
        0,
@@ -172,13 +172,13 @@
    "turkeys": [
     {
      "id": "wb",
-     "style": "queen",
+     "style": "wishbug",
      "at": [
       0,
       -10,
       0
      ],
-     "scale": 4.0,
+     "scale": 3.1,
      "z_keys": [
       [
        0,
@@ -1130,13 +1130,13 @@
    "turkeys": [
     {
      "id": "wb",
-     "style": "queen",
+     "style": "wishbug",
      "at": [
       0,
       -10,
       0
      ],
-     "scale": 4.0,
+     "scale": 3.1,
      "z_keys": [
       [
        0,
@@ -1233,13 +1233,13 @@
    "turkeys": [
     {
      "id": "wb",
-     "style": "queen",
+     "style": "wishbug",
      "at": [
       0,
       -10,
       0
      ],
-     "scale": 4.0,
+     "scale": 3.1,
      "z_keys": [
       [
        0,
@@ -1296,13 +1296,13 @@
    "turkeys": [
     {
      "id": "wb",
-     "style": "queen",
+     "style": "wishbug",
      "at": [
       0,
       -10,
       0
      ],
-     "scale": 4.0,
+     "scale": 3.1,
      "pecks": [
       "w0"
      ]
@@ -1376,13 +1376,13 @@
    "turkeys": [
     {
      "id": "wb",
-     "style": "queen",
+     "style": "wishbug",
      "at": [
       0,
       -10,
       0
      ],
-     "scale": 4.0,
+     "scale": 3.1,
      "pecks": [
       "w9",
       "w10"
@@ -1453,13 +1453,13 @@
    "turkeys": [
     {
      "id": "wb",
-     "style": "queen",
+     "style": "wishbug",
      "at": [
       0,
       -10,
       0
      ],
-     "scale": 4.0,
+     "scale": 3.1,
      "pecks": [
       "w1"
      ]
@@ -1522,13 +1522,13 @@
    "turkeys": [
     {
      "id": "wb",
-     "style": "queen",
+     "style": "wishbug",
      "at": [
       0,
       -10,
       0
      ],
-     "scale": 4.0,
+     "scale": 3.1,
      "scale_keys": [
       [
        0,
@@ -1580,13 +1580,13 @@
    "turkeys": [
     {
      "id": "wb",
-     "style": "queen",
+     "style": "wishbug",
      "at": [
       0,
       -10,
       0
      ],
-     "scale": 5.6
+     "scale": 4.4
     }
    ],
    "do": [
@@ -1637,13 +1637,13 @@
    "turkeys": [
     {
      "id": "wb",
-     "style": "queen",
+     "style": "wishbug",
      "at": [
       0,
       -10,
       0
      ],
-     "scale": 5.6,
+     "scale": 4.4,
      "hide": "w0+0.1"
     },
     {

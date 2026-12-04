@@ -7,6 +7,8 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   cootie      the small cootie bug that spreads it (green, big eyes); scale 0.3-0.5 for swarms
   queen       the Cootie Queen: crowned, angry face, purple-spotted, big wings; use scale 3.5-4.5
   dog         a friendly brown dog with floppy ears and a red collar (scale 0.8)
+  wishbug     the Wishbug: a scary shadow bug rearing out of the sand, four glowing red eyes, a huge jagged grin,
+              horns, back spikes and raised claws; use scale 3.5-4.5
   rat         a grey cartoon rat: big pink round ears, long pink tail, buck teeth, whiskers (scale 0.6-0.8)
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
 
@@ -17,7 +19,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "rat", "gatekeeper")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "rat", "wishbug", "gatekeeper")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -144,6 +146,38 @@ def dog(k, coat="#c58a50"):
     k.box((1.2, 0.2, 0.25), (0, 1.0, 2.0), "#ef4444", bevel=0.06)                          # collar
 
 
+def wishbug(k):
+    """Wishbug story (2026-12-04): the monster under the sandbox. Rears up like a mantis, ~4.2 tall at scale 1."""
+    shell, shell2, belly = "#2a1838", "#3b2350", "#5b2a3a"
+    eye, tooth, gum = "#ff2a2a", "#f5f1e6", "#120509"
+    k.sphere(1.25, (0, -1.6, 1.1), shell, scale=(1.0, 1.4, 0.75), rough=0.3)                  # abdomen
+    for i, y in enumerate((-0.8, -1.6, -2.4)):                                                # abdomen bands
+        k.box((2.3 - 0.3 * i, 0.12, 1.3 - 0.2 * i), (0, y, 1.35 - 0.1 * i), shell2, bevel=0.05)
+    k.box((1.7, 1.3, 2.0), (0, 0.3, 2.2), shell, rot=(25, 0, 0), bevel=0.35)                  # reared-up thorax
+    k.box((1.2, 0.3, 1.6), (0, 0.95, 2.1), belly, rot=(25, 0, 0), bevel=0.1)                  # ribbed belly
+    for j in range(5):                                                                        # back spikes
+        k.cyl(0.22, 0.75, (0, -0.2 - 0.6 * j, 3.1 - 0.35 * j), "#160b20", r2=0.0, sides=4, rot=(-30, 0, 0), bevel=0.0)
+    k.box((1.9, 1.5, 1.4), (0, 1.35, 3.35), shell2, bevel=0.35)                               # big head
+    k.box((2.1, 0.5, 0.35), (0, 2.05, 3.85), shell, rot=(-12, 0, 0), bevel=0.1)               # heavy brow
+    for sx in (-1, 1):                                                                        # 4 glowing eyes
+        k.sphere(0.2, (sx * 0.55, 2.12, 3.6), eye, scale=(1.3, 0.5, 0.8), emit=8.0, rough=0.3)
+        k.sphere(0.13, (sx * 0.28, 2.14, 3.95), eye, scale=(1.3, 0.5, 0.8), emit=8.0, rough=0.3)
+        k.cyl(0.18, 1.3, (sx * 0.75, 1.1, 4.4), "#d9d2c0", r2=0.02, sides=8, rot=(-35, sx * 30, 0), bevel=0.0)  # horns
+    k.box((1.6, 0.2, 0.62), (0, 2.08, 2.95), gum, bevel=0.06)                                 # wide grin
+    for i in range(7):                                                                        # jagged teeth
+        x = -0.66 + i * 0.22
+        k.cyl(0.09, 0.32, (x, 2.2, 3.12), tooth, r2=0.0, sides=4, rot=(180, 0, 0), bevel=0.0)
+        k.cyl(0.08, 0.26, (x + 0.11, 2.2, 2.78), tooth, r2=0.0, sides=4, bevel=0.0)
+    for sx in (-1, 1):                                                                        # mandibles
+        k.box((0.22, 0.9, 0.22), (sx * 0.85, 2.3, 2.8), "#160b20", rot=(0, 0, sx * 30), bevel=0.06)
+    _legs(k, "#160b20", half_w=0.9, ys=(-0.6, -1.5, -2.4), z=1.0, thick=0.22, reach=1.6)      # spindly legs
+    for sx in (-1, 1):                                                                        # raised claws
+        k.box((0.28, 0.28, 1.4), (sx * 1.05, 1.2, 2.7), "#160b20", rot=(-20, sx * -25, 0), bevel=0.06)
+        k.box((0.24, 1.3, 0.24), (sx * 1.35, 1.75, 3.4), "#160b20", rot=(30, 0, sx * 10), bevel=0.06)
+        k.cyl(0.14, 0.7, (sx * 1.4, 2.45, 3.25), tooth, r2=0.0, sides=4, rot=(120, 0, 0), bevel=0.0)    # claw tips
+    _wings(k, 0.5, -0.6, 2.4, 2.6, 1.3, color="#4c1d95", emit=0.15, tilt=30)
+
+
 def rat(k, fur="#8b8f99"):
     """Wishbug story (2026-12-04): a grey Roblox-style rat, same size class as the dog, faces +y."""
     belly, pink, dpink = "#c9ccd3", "#f4a3b5", "#e37a93"
@@ -236,6 +270,8 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         dog(k)
     elif style == "rat":
         rat(k)
+    elif style == "wishbug":
+        wishbug(k)
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
