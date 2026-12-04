@@ -997,6 +997,15 @@
     "verb:run",
     "prop:finish_ribbon"
    ]
+  },
+  {
+   "words": [
+    "rat",
+    "rats"
+   ],
+   "need": [
+    "creature:rat"
+   ]
   }
  ]
 }

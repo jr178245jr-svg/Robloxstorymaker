@@ -1,0 +1,2046 @@
+{
+ "cast": {
+  "me": "red",
+  "dad": "dad",
+  "mom": "mom",
+  "mia": "mia",
+  "jax": "jax",
+  "lily": "lily",
+  "gma": "mrsclaus",
+  "mdad": "pizza_guy",
+  "grandma": "grandma",
+  "kai": "kai"
+ },
+ "beats": [
+  {
+   "text": "In this town, a monster grants wishes, and someone always pays.",
+   "set": "playground",
+   "place": {
+    "jax": [
+     -7,
+     -3,
+     -60
+    ],
+    "lily": [
+     7,
+     -3,
+     60
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wb",
+     "style": "queen",
+     "at": [
+      0,
+      -10,
+      0
+     ],
+     "scale": 4.0,
+     "z_keys": [
+      [
+       0,
+       -16
+      ],
+      [
+       "w3",
+       0
+      ]
+     ]
+    },
+    {
+     "id": "r1",
+     "style": "rat",
+     "scale": 0.7
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "turkey",
+     "id": "r1",
+     "at": "w9"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": "w10"
+    },
+    {
+     "who": "jax",
+     "do": "sfx",
+     "name": "rise",
+     "gain": 0.8,
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "ground"
+    },
+    {
+     "at": "w7",
+     "on": [
+      "jax",
+      "lily"
+     ],
+     "size": "medium",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It lives under the playground sandbox.",
+   "set": "playground",
+   "look": "day",
+   "turkeys": [
+    {
+     "id": "wb",
+     "style": "queen",
+     "at": [
+      0,
+      -10,
+      0
+     ],
+     "scale": 4.0,
+     "z_keys": [
+      [
+       0,
+       -16
+      ],
+      [
+       "w3",
+       -10.5
+      ],
+      [
+       "w5",
+       -16
+      ]
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "high"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "You whisper your wish into the sand, and it rises up to listen.",
+   "set": "playground",
+   "place": {
+    "mia": [
+     3,
+     -3,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wb",
+     "style": "queen",
+     "at": [
+      0,
+      -10,
+      0
+     ],
+     "scale": 4.0,
+     "z_keys": [
+      [
+       0,
+       -16
+      ],
+      [
+       "w9",
+       -16
+      ],
+      [
+       "w12",
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "think",
+     "face": "sus",
+     "at": "w1",
+     "until": "w9"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "face": "terror",
+     "at": "w10"
+    },
+    {
+     "who": "mia",
+     "do": "sfx",
+     "name": "rise",
+     "gain": 0.8,
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "ground"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Jax wished for a new bike. He got one.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "jax": [
+     -4,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "ride",
+     "to": [
+      8,
+      6
+     ],
+     "at": "w6",
+     "until": "w8+0.5"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "sfx",
+     "name": "sparkle",
+     "gain": 0.6,
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": 15
+    },
+    {
+     "at": "w7",
+     "on": "jax",
+     "size": "wide",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia wished for pizza every day. She got that too.",
+   "set": "cafeteria",
+   "place": {
+    "mia": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": "w2",
+     "until": "w9+0.4"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "close",
+     "az": -15
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "But here's the secret nobody tells you.",
+   "set": "playground",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "think",
+     "face": "sus",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SHHH...",
+     "show": "w3",
+     "color": "#c084fc",
+     "size": 1.0,
+     "sfx": null,
+     "over": "me",
+     "z": 6.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Right after every wish, someone the wisher loves turns into a rat.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     -3,
+     0,
+     25
+    ],
+    "gma": [
+     3,
+     0,
+     -25
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "r1",
+     "style": "rat",
+     "scale": 0.7
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "turkey",
+     "id": "r1",
+     "at": "w10"
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "face": "terror",
+     "at": "w11"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "gma"
+     ],
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": {
+      "x": 3,
+      "y": 0
+     },
+     "size": "medium",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Jax's grandma.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     -3,
+     0,
+     25
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "r1",
+     "style": "rat",
+     "at": [
+      3,
+      0,
+      -25
+     ],
+     "scale": 0.7
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "medium",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia's dad.",
+   "set": "cafeteria",
+   "place": {
+    "mia": [
+     -2.5,
+     0,
+     20
+    ],
+    "mdad": [
+     2.5,
+     0,
+     -20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "r2",
+     "style": "rat",
+     "scale": 0.7
+    }
+   ],
+   "do": [
+    {
+     "who": "mdad",
+     "do": "turkey",
+     "id": "r2",
+     "at": 0.15
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": 0.25
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "mdad"
+     ],
+     "size": "medium",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That's why this town has so many rats. And why they always look so sad.",
+   "set": "school_front",
+   "turkeys": [
+    {
+     "id": "k0",
+     "style": "rat",
+     "at": [
+      -9,
+      2,
+      -90
+     ],
+     "scale": 0.7,
+     "walk": [
+      [
+       0.0,
+       -3,
+       2
+      ]
+     ],
+     "speed": 3.0
+    },
+    {
+     "id": "k1",
+     "style": "rat",
+     "at": [
+      6,
+      4,
+      90
+     ],
+     "scale": 0.7,
+     "walk": [
+      [
+       0.2,
+       1,
+       4
+      ]
+     ],
+     "speed": 3.0
+    },
+    {
+     "id": "k2",
+     "style": "rat",
+     "at": [
+      -3,
+      -1,
+      0
+     ],
+     "scale": 0.7,
+     "walk": [
+      [
+       0.4,
+       -3,
+       -1
+      ]
+     ],
+     "speed": 3.0
+    },
+    {
+     "id": "k3",
+     "style": "rat",
+     "at": [
+      11,
+      -2,
+      90
+     ],
+     "scale": 0.7,
+     "walk": [
+      [
+       0.6000000000000001,
+       5,
+       -2
+      ]
+     ],
+     "speed": 3.0
+    },
+    {
+     "id": "k4",
+     "style": "rat",
+     "at": [
+      -14,
+      -3,
+      -90
+     ],
+     "scale": 0.7,
+     "walk": [
+      [
+       0.8,
+       -9,
+       -3
+      ]
+     ],
+     "speed": 3.0
+    },
+    {
+     "id": "k5",
+     "style": "rat",
+     "at": [
+      2,
+      6,
+      20
+     ],
+     "scale": 0.7,
+     "walk": [
+      [
+       1.0,
+       2,
+       6
+      ]
+     ],
+     "speed": 3.0
+    },
+    {
+     "id": "k6",
+     "style": "rat",
+     "at": [
+      15,
+      3,
+      90
+     ],
+     "scale": 0.7,
+     "walk": [
+      [
+       1.2000000000000002,
+       11,
+       3
+      ]
+     ],
+     "speed": 3.0
+    }
+   ],
+   "not_shown": {
+    "sad": "rats have no faces to look sad"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "wide",
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": {
+      "x": -3,
+      "y": -1
+     },
+     "size": "medium",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I've never made a wish. Not one. Not even on my birthday.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "at": "w1",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": 15,
+     "at": "w7"
+    }
+   ],
+   "not_shown": {
+    "birthday": "no cake: arms crossed instead"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "me",
+     "size": "close",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then last week, I got really sick.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -7,
+      "y": -3
+     },
+     "size": "wide",
+     "height": "high"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mom sat by my bed all night.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ],
+    "mom": [
+     -1.5,
+     2.0,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "dizzy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "mom"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "At midnight, she walked to the sandbox.",
+   "set": "playground",
+   "place": {
+    "mom": [
+     14,
+     5,
+     129
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "walk",
+     "to": [
+      4,
+      -3
+     ],
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "think",
+     "face": "worried",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The next morning, I felt great.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And Dad was a rat on the driveway. Mom cried.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     4,
+     0,
+     -30
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "rd",
+     "style": "rat",
+     "at": [
+      -2,
+      -1,
+      20
+     ],
+     "scale": 0.7
+    }
+   ],
+   "not_shown": {
+    "dad": "Dad is the rat"
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "cry",
+     "at": "w8"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -2,
+      "y": -1
+     },
+     "size": "medium",
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "mom",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I couldn't wish him back, because then someone else would pay.",
+   "set": "driveway",
+   "place": {
+    "me": [
+     -3,
+     1,
+     15
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "rd",
+     "style": "rat",
+     "at": [
+      1,
+      -1,
+      20
+     ],
+     "scale": 0.7
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "teary",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -1,
+      "y": 0
+     },
+     "size": "medium",
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": "me",
+     "size": "close",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But Grandma told me the oldest rule.",
+   "set": "driveway",
+   "place": {
+    "me": [
+     -3,
+     0,
+     30
+    ],
+    "grandma": [
+     3,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "point",
+     "xy": [
+      0,
+      10
+     ],
+     "face": "talk",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "grandma"
+     ],
+     "size": "medium",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "grandma",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The Wishbug has to grant every wish it hears. Even its own.",
+   "set": "playground",
+   "turkeys": [
+    {
+     "id": "wb",
+     "style": "queen",
+     "at": [
+      0,
+      -10,
+      0
+     ],
+     "scale": 4.0,
+     "z_keys": [
+      [
+       0,
+       -6
+      ],
+      [
+       "w2",
+       0
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "EVEN ITS OWN!",
+     "show": "w9",
+     "color": "#facc15",
+     "size": 1.2,
+     "sfx": null,
+     "pos": [
+      0,
+      -6,
+      19
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "ground"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So that night, I went to the sandbox.",
+   "set": "playground",
+   "place": {
+    "me": [
+     12,
+     5,
+     128
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      3,
+      -2
+     ],
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The Wishbug rose up, huge and grinning.",
+   "set": "playground",
+   "place": {
+    "me": [
+     4,
+     -1,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wb",
+     "style": "queen",
+     "at": [
+      0,
+      -10,
+      0
+     ],
+     "scale": 4.0,
+     "z_keys": [
+      [
+       0,
+       -16
+      ],
+      [
+       "w3",
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "shock",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "sfx",
+     "name": "rise",
+     "gain": 0.8,
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "ground"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Make a wish,\" it hissed. \"No,\" I said.",
+   "set": "playground",
+   "place": {
+    "me": [
+     4,
+     -1,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wb",
+     "style": "queen",
+     "at": [
+      0,
+      -10,
+      0
+     ],
+     "scale": 4.0,
+     "pecks": [
+      "w0"
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "angry",
+     "at": "w5",
+     "keep": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "Make a wish...",
+     "show": "w0",
+     "color": "#c084fc",
+     "size": 1.0,
+     "sfx": null,
+     "pos": [
+      0,
+      -9,
+      17
+     ],
+     "hide": "w5"
+    },
+    {
+     "text": "NO.",
+     "show": "w5",
+     "color": "#facc15",
+     "size": 1.0,
+     "sfx": null,
+     "over": "me"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "ground"
+    },
+    {
+     "at": "w5",
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"But I bet you can't make yourself any bigger.\" It laughed.",
+   "set": "playground",
+   "place": {
+    "me": [
+     4,
+     -1,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wb",
+     "style": "queen",
+     "at": [
+      0,
+      -10,
+      0
+     ],
+     "scale": 4.0,
+     "pecks": [
+      "w9",
+      "w10"
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "point",
+     "xy": [
+      0,
+      -10
+     ],
+     "face": "smug",
+     "at": "w2"
+    }
+   ],
+   "not_shown": {
+    "laughed": "the Wishbug laughs: it bobs and HA HA HA"
+   },
+   "signs": [
+    {
+     "text": "HA HA HA!",
+     "show": "w9",
+     "color": "#c084fc",
+     "size": 1.0,
+     "sfx": null,
+     "pos": [
+      0,
+      -9,
+      17
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "ground"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"I wish I was the biggest thing in this town!\"",
+   "set": "playground",
+   "place": {
+    "me": [
+     4,
+     -1,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wb",
+     "style": "queen",
+     "at": [
+      0,
+      -10,
+      0
+     ],
+     "scale": 4.0,
+     "pecks": [
+      "w1"
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "I WISH I WAS THE BIGGEST!",
+     "show": "w0",
+     "color": "#c084fc",
+     "size": 0.9,
+     "sfx": null,
+     "pos": [
+      0,
+      -9,
+      18
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "ground"
+    },
+    {
+     "at": "w6",
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It grew, and grew, and then it froze.",
+   "set": "playground",
+   "place": {
+    "me": [
+     6,
+     3,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wb",
+     "style": "queen",
+     "at": [
+      0,
+      -10,
+      0
+     ],
+     "scale": 4.0,
+     "scale_keys": [
+      [
+       0,
+       1
+      ],
+      [
+       "w1",
+       1.35
+      ],
+      [
+       "w3",
+       1.8
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "shock",
+     "face": "terror",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "ground"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That's when I realized the only thing the Wishbug loves is itself.",
+   "set": "playground",
+   "place": {
+    "me": [
+     6,
+     3,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wb",
+     "style": "queen",
+     "at": [
+      0,
+      -10,
+      0
+     ],
+     "scale": 7.2
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "think",
+     "face": "sus",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "ground"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Poof. A tiny rat dropped into the sand.",
+   "set": "playground",
+   "place": {
+    "me": [
+     6,
+     3,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wb",
+     "style": "queen",
+     "at": [
+      0,
+      -10,
+      0
+     ],
+     "scale": 7.2,
+     "hide": "w0+0.1"
+    },
+    {
+     "id": "rw",
+     "style": "rat",
+     "at": [
+      0,
+      -8,
+      0
+     ],
+     "scale": 0.5,
+     "show": "w0+0.1",
+     "z_keys": [
+      [
+       "w0+0.1",
+       9
+      ],
+      [
+       "w5",
+       0.7
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "shock",
+     "face": "shock",
+     "at": "w0+0.2"
+    },
+    {
+     "who": "me",
+     "do": "sfx",
+     "name": "sparkle",
+     "gain": 0.8,
+     "at": "w0+0.1"
+    },
+    {
+     "who": "me",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.8,
+     "at": "w0+0.1"
+    }
+   ],
+   "not_shown": {
+    "poof": "the bug pops away with a sparkle sound"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "ground"
+    },
+    {
+     "at": "w3",
+     "on": {
+      "x": 0,
+      "y": -8
+     },
+     "size": "medium",
+     "height": "high"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "All over town, rats poofed back into people.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -8,
+     1,
+     15
+    ],
+    "gma": [
+     -3,
+     3,
+     5
+    ],
+    "mdad": [
+     3,
+     3,
+     -5
+    ],
+    "lily": [
+     8,
+     1,
+     -15
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "p0",
+     "style": "rat",
+     "at": [
+      -8,
+      1,
+      15
+     ],
+     "scale": 0.7
+    },
+    {
+     "id": "p1",
+     "style": "rat",
+     "at": [
+      -3,
+      3,
+      5
+     ],
+     "scale": 0.7
+    },
+    {
+     "id": "p2",
+     "style": "rat",
+     "at": [
+      3,
+      3,
+      -5
+     ],
+     "scale": 0.7
+    },
+    {
+     "id": "p3",
+     "style": "rat",
+     "at": [
+      8,
+      1,
+      -15
+     ],
+     "scale": 0.7
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "unturkey",
+     "id": "p0",
+     "at": "w4"
+    },
+    {
+     "who": "gma",
+     "do": "unturkey",
+     "id": "p1",
+     "at": "w4"
+    },
+    {
+     "who": "mdad",
+     "do": "unturkey",
+     "id": "p2",
+     "at": "w5"
+    },
+    {
+     "who": "lily",
+     "do": "unturkey",
+     "id": "p3",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "mdad",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Dad hugged Mom so hard.",
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -2.2,
+     0,
+     -90
+    ],
+    "mom": [
+     2.2,
+     0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hug",
+     "to": "mom",
+     "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "mom"
+     ],
+     "size": "medium",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Now the sandbox is quiet.",
+   "set": "playground",
+   "look": "day",
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "wide",
+     "height": "high"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But last night, I heard Jax whisper into the sand.",
+   "set": "playground",
+   "place": {
+    "me": [
+     -12,
+     5,
+     -60
+    ],
+    "jax": [
+     3,
+     -3,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "think",
+     "face": "sus",
+     "at": "w4",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And something squeaked back.",
+   "set": "playground",
+   "place": {
+    "jax": [
+     3,
+     -3,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "rs",
+     "style": "rat",
+     "at": [
+      0,
+      -8,
+      0
+     ],
+     "scale": 0.5,
+     "show": "w1",
+     "z_keys": [
+      [
+       "w1",
+       -2
+      ],
+      [
+       "w3",
+       0.7
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "shock",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "sfx",
+     "name": "ui_pop",
+     "gain": 0.7,
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "medium",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

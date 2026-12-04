@@ -7,6 +7,7 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   cootie      the small cootie bug that spreads it (green, big eyes); scale 0.3-0.5 for swarms
   queen       the Cootie Queen: crowned, angry face, purple-spotted, big wings; use scale 3.5-4.5
   dog         a friendly brown dog with floppy ears and a red collar (scale 0.8)
+  rat         a grey cartoon rat: big pink round ears, long pink tail, buck teeth, whiskers (scale 0.6-0.8)
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
@@ -16,7 +17,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "rat", "gatekeeper")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -143,6 +144,30 @@ def dog(k, coat="#c58a50"):
     k.box((1.2, 0.2, 0.25), (0, 1.0, 2.0), "#ef4444", bevel=0.06)                          # collar
 
 
+def rat(k, fur="#8b8f99"):
+    """Wishbug story (2026-12-04): a grey Roblox-style rat, same size class as the dog, faces +y."""
+    belly, pink, dpink = "#c9ccd3", "#f4a3b5", "#e37a93"
+    k.box((1.5, 2.4, 1.3), (0, -0.1, 1.15), fur, bevel=0.45)                              # round body
+    k.box((1.1, 1.6, 0.4), (0, 0.0, 0.55), belly, bevel=0.15)                              # belly
+    k.box((1.15, 1.2, 1.05), (0, 1.45, 1.75), fur, bevel=0.35)                             # head
+    k.box((0.7, 0.8, 0.6), (0, 2.2, 1.6), fur, bevel=0.25)                                 # pointy snout
+    k.sphere(0.17, (0, 2.62, 1.68), pink, rough=0.3)                                       # nose
+    k.box((0.34, 0.08, 0.3), (0, 2.52, 1.28), "#ffffff", bevel=0.03)                       # buck teeth
+    for sx in (-1, 1):
+        k.sphere(0.15, (sx * 0.3, 1.98, 2.0), "#111111", rough=0.2)                        # eyes
+        k.sphere(0.05, (sx * 0.27, 2.11, 2.06), "#ffffff", rough=0.2)
+        k.cyl(0.5, 0.12, (sx * 0.55, 1.3, 2.55), fur, rot=(90, 0, sx * 15), sides=20, bevel=0.03)   # round ears
+        k.cyl(0.36, 0.14, (sx * 0.55, 1.35, 2.55), pink, rot=(90, 0, sx * 15), sides=20, bevel=0.02)
+        for zz, tilt in ((1.6, 8), (1.5, -8)):                                             # whiskers
+            k.box((0.9, 0.03, 0.03), (sx * 0.7, 2.4, zz), "#2b2b2b", rot=(0, tilt * sx, sx * -12), bevel=0.0)
+        for y in (0.7, -0.8):
+            k.box((0.34, 0.34, 0.6), (sx * 0.45, y, 0.3), fur, bevel=0.1)                  # legs
+            k.box((0.4, 0.5, 0.14), (sx * 0.45, y + 0.1, 0.07), pink, bevel=0.05)          # paws
+    for i in range(4):                                                                    # long curly pink tail
+        k.box((0.16, 0.8, 0.16), (0.15 * math.sin(i * 1.3), -1.6 - 0.7 * i, 0.9 - 0.18 * i), dpink,
+              rot=(-25 + 12 * i, 0, 15 * math.sin(i * 1.3)), bevel=0.06)
+
+
 def gatekeeper(k, pose="down", red=False):
     """The maze's Gatekeeper (2026-11-20): a hunched stone giant, mossy, heavy brow, glowing eyes (cyan, or red when
     it hunts), a big nose (it sniffs) and arms so long the fists hang by its ankles. Kid-sized like the other
@@ -209,6 +234,8 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         queen(k)
     elif style == "dog":
         dog(k)
+    elif style == "rat":
+        rat(k)
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
