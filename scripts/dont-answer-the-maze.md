@@ -27,3 +27,11 @@ In this town, if the maze says your name, you're gone. Your feet just turn and m
 | Gatekeeper stomps, "BUG!" | Gatekeeper | maze_hall | walk, shake | yes |
 | burst out at sunrise, Mom hugs | | maze_exit (dusk) | run, hug | yes |
 | "what is your real name?" / maze listening | Gatekeeper eye over wall | maze_exit | Gatekeeper peeks over wall | yes |
+
+## Posting
+
+**Title:** In this town, if the maze says your name, you're gone 😳 #shorts
+
+**Caption:** The maze can only call names it has heard out loud... and nobody has ever heard mine 🤫 Then it called my dad. Wait for the ending 👀 What do you think Bug's real name is? 👇
+
+**Hashtags:** #shorts #roblox #inthistown #robloxstory #robloxedit #storytime #maze #plottwist #animation #fyp
