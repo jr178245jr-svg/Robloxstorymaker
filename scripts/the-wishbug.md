@@ -2,7 +2,7 @@
 length: 60 s | words: 270
 rule: In this town, a monster under the sandbox grants wishes, and someone always pays (secret: someone the wisher loves turns into a rat).
 loophole: the Wishbug has to grant every wish it hears, even its own -> I trick it into wishing, and the only thing it loves is itself, so it becomes a rat
-cast: I (= red), Mom (mom), Dad (dad), Jax, Mia (mia), Grandma (grandma), villain: the Wishbug (giant bug, "queen" style)
+cast: I (= red), Mom (mom), Dad (dad), Jax, Mia (mia), Grandma (grandma), villain: the Wishbug (scary shadow bug, "wishbug" style)
 score: 19/22
 other titles: "Don't Wish", "Never Make a WISH"
 
@@ -28,3 +28,11 @@ In this town, a monster grants wishes, and someone always pays. It lives under t
 | Poof, tiny rat drops | rat | playground | sparkle, bug hides, rat drops | TO BUILD (rat creature) |
 | rats poof back into people, Dad hugs Mom | | driveway | poof back, hug | TO BUILD (rat creature) |
 | Jax whispers, something squeaked back | sandbox | playground | Jax kneels, a squeak | yes |
+
+## Posting
+
+**Title:** In this town, a monster grants wishes... but someone always pays 😳 #shorts
+
+**Caption:** Every wish has a secret price: someone you love turns into a rat 🐀 I never made a wish... until my mom made one for me. Wait for the ending 👀 What would YOU wish for? 👇
+
+**Hashtags:** #shorts #roblox #inthistown #robloxstory #robloxedit #storytime #scary #wish #plottwist #fyp
