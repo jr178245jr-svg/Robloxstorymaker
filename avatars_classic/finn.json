@@ -1,0 +1,19 @@
+{
+  "name": "finn",
+  "role": "kid who turned ten with no power",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    14603381296
+  ],
+  "shirt": 2072082108,
+  "pants": 7718540287
+}

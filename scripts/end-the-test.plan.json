@@ -1,0 +1,3598 @@
+{
+ "cast": {
+  "me": "red",
+  "lily": "lily",
+  "jax": "jax",
+  "mia": "mia",
+  "grandma": "grandma",
+  "gary": "coach",
+  "dad": "dad",
+  "mom": "mom",
+  "theo": "finn",
+  "june": "june"
+ },
+ "beats": [
+  {
+   "text": "In this town, everyone gets a superpower at ten, or gets deleted.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -6,
+     1,
+     20
+    ],
+    "june": [
+     6,
+     1,
+     -20
+    ],
+    "theo": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "fly",
+     "h": 6,
+     "at": 0,
+     "dur": 0.8
+    },
+    {
+     "who": "june",
+     "do": "fly",
+     "h": 4,
+     "at": "w2",
+     "dur": 0.6
+    },
+    {
+     "who": "june",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    },
+    {
+     "who": "theo",
+     "do": "sink",
+     "to": 7,
+     "dur": 0.7,
+     "at": "w10",
+     "slam": true
+    },
+    {
+     "who": "jax",
+     "do": "sparkle",
+     "on": "jax",
+     "z": 8,
+     "at": "w6",
+     "pose": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": [
+      "jax",
+      "june",
+      "theo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Jax flies to school every morning.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -12,
+     6,
+     -100
+    ]
+   },
+   "flying": {
+    "jax": 5
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "walk",
+     "to": [
+      10,
+      2
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "bus": "w3",
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Mia turns into a ladybug when she sneezes.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "lb",
+     "style": "ladybug",
+     "at": "mia",
+     "show": "w7",
+     "scale": 0.9
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sus",
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "turkey",
+     "id": "lb",
+     "at": "w7"
+    },
+    {
+     "who": "mia",
+     "do": "sfx",
+     "name": "boing",
+     "gain": 0.6,
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "az": 10
+    },
+    {
+     "at": "w6",
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "medium",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Grandma sinks through the floor whenever she wants.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "sink",
+     "to": 2.5,
+     "at": "w1",
+     "dur": 0.5
+    },
+    {
+     "who": "grandma",
+     "do": "sink",
+     "to": 7.5,
+     "at": "w5",
+     "dur": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Coach Gary can jump over the whole school.",
+   "set": "school_front",
+   "place": {
+    "gary": [
+     -4,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "jump",
+     "dx": 0,
+     "dy": -26,
+     "height": 18,
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": {
+      "x": -4,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "ground"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My dad shoots sparkles out of his hands, which is mostly useless.",
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -2,
+     0,
+     20
+    ],
+    "me": [
+     3,
+     1,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "sparkle",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "sparkle",
+     "at": "w6",
+     "face": "joy",
+     "pose": false
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "sus",
+     "at": "w9"
+    }
+   ],
+   "not_shown": {
+    "hands": "the sparkles burst from his hands (arms out)"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But if you turn ten with no power, the floor eats you.",
+   "set": "school_front",
+   "place": {
+    "theo": [
+     0,
+     0,
+     0
+    ],
+    "mia": [
+     -5,
+     2,
+     -40
+    ],
+    "jax": [
+     5,
+     2,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "sad",
+     "at": "w3"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    },
+    {
+     "who": "theo",
+     "do": "sink",
+     "to": 7,
+     "dur": 0.6,
+     "at": "w10",
+     "slam": true
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "face": "shock",
+     "at": "w11"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": [
+      "theo",
+      "mia",
+      "jax"
+     ],
+     "size": "wide",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nobody has ever come back.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     -3,
+     2,
+     -30
+    ],
+    "jax": [
+     3,
+     2,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "turn": 0,
+     "nod": 20,
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "jax"
+     ],
+     "size": "medium",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I turned ten yesterday.",
+   "set": "dining_room",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nothing happened.",
+   "set": "dining_room",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Not one sparkle.",
+   "set": "dining_room",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "not_shown": {
+    "sparkle": "no sparkle: that is the joke"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Jax laughed at me all week.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -2.5,
+     0,
+     -60
+    ],
+    "me": [
+     2.5,
+     0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      2.5,
+      0
+     ],
+     "face": "grin",
+     "at": "w0"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "me",
+     "size": "close",
+     "az": -35
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I tried flying off my bed. Face first.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -4.5,
+     3,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "fly",
+     "h": 2.5,
+     "at": "w2",
+     "dur": 0.4
+    },
+    {
+     "who": "me",
+     "do": "land",
+     "at": "w4",
+     "dur": 0.3
+    },
+    {
+     "who": "me",
+     "do": "fall",
+     "at": "w6",
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I tried sinking through the floor. Just a bump.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "think",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 0.25,
+     "at": "w4",
+     "slam": true
+    },
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 0.0,
+     "at": "w7",
+     "dur": 0.3
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "me",
+     "size": "close",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Dad tried sparkling a power into me.",
+   "set": "bedroom",
+   "place": {
+    "dad": [
+     -2.6,
+     1,
+     -60
+    ],
+    "me": [
+     2.6,
+     1,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "sparkle",
+     "on": "me",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "sparkle",
+     "on": "me",
+     "at": "w5",
+     "pose": false
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "me"
+     ],
+     "size": "medium",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Now I'm just sparkly.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sparkle",
+     "on": "me",
+     "at": 0.1,
+     "z": 3.0,
+     "n": 8,
+     "pose": false
+    },
+    {
+     "who": "me",
+     "do": "sparkle",
+     "on": "me",
+     "at": "w2",
+     "z": 2.0,
+     "n": 6,
+     "pose": false
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "angry",
+     "at": "w1",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My best friend Lily got flying on her birthday.",
+   "set": "park",
+   "place": {
+    "lily": [
+     0,
+     0,
+     0
+    ],
+    "me": [
+     5,
+     2,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "fly",
+     "h": 4,
+     "at": "w4",
+     "dur": 0.7
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "not_shown": {
+    "birthday": "no cake: her flying is the birthday gift"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "lily",
+      "me"
+     ],
+     "size": "wide",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"You'll get one,\" she said. \"Everyone does.\"",
+   "set": "park",
+   "place": {
+    "lily": [
+     -2.4,
+     0,
+     -60
+    ],
+    "me": [
+     2.4,
+     0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "nod",
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then Grandma whispered something weird.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     -2.4,
+     0,
+     -60
+    ],
+    "me": [
+     2.4,
+     0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w3"
+    },
+    {
+     "who": "grandma",
+     "do": "look",
+     "turn": 0,
+     "nod": 12,
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "me"
+     ],
+     "size": "medium",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"If you ever sink too deep, you'll see what's under the town.\"",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     -2.4,
+     0,
+     -60
+    ],
+    "me": [
+     2.4,
+     0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "point",
+     "xy": [
+      0,
+      2
+     ],
+     "face": "sus",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    }
+   ],
+   "not_shown": {
+    "sink": "Grandma only says it here"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "close",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "me",
+     "size": "close",
+     "az": -35
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That night, the Mayor's giant face rose over the houses.",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     0,
+     3,
+     0
+    ],
+    "mom": [
+     -4,
+     4,
+     15
+    ],
+    "dad": [
+     4,
+     4,
+     -15
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "mh",
+     "style": "mayorhead",
+     "at": [
+      0,
+      -45,
+      0
+     ],
+     "scale": 9.0,
+     "z_keys": [
+      [
+       0,
+       -60
+      ],
+      [
+       "w4",
+       -60
+      ],
+      [
+       "w8",
+       8
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "mayor",
+     "pos": [
+      0,
+      -45,
+      8.0
+     ],
+     "size": [
+      37.800000000000004,
+      37.800000000000004,
+      50.4
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w7"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "terror",
+     "at": "w7"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "terror",
+     "at": "w7"
+    },
+    {
+     "who": "me",
+     "do": "sfx",
+     "name": "rise",
+     "gain": 0.8,
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": [
+      "me",
+      "mom",
+      "dad"
+     ],
+     "size": "medium",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"No power,\" it boomed. \"Midnight. Or you're deleted.\"",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     0,
+     3,
+     0
+    ],
+    "mom": [
+     -4,
+     4,
+     15
+    ],
+    "dad": [
+     4,
+     4,
+     -15
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "mh",
+     "style": "mayorhead",
+     "at": [
+      0,
+      -45,
+      0
+     ],
+     "scale": 9.0,
+     "z": 8
+    }
+   ],
+   "frames": [
+    {
+     "name": "mayor",
+     "pos": [
+      0,
+      -45,
+      8
+     ],
+     "size": [
+      37.800000000000004,
+      37.800000000000004,
+      50.4
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "sfx",
+     "name": "thud",
+     "gain": 0.7,
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "A huge number lit up the sky. Three hours.",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     0,
+     3,
+     0
+    ],
+    "mom": [
+     -4,
+     4,
+     15
+    ],
+    "dad": [
+     4,
+     4,
+     -15
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "mh",
+     "style": "mayorhead",
+     "at": [
+      0,
+      -45,
+      0
+     ],
+     "scale": 9.0,
+     "z": 8
+    }
+   ],
+   "frames": [
+    {
+     "name": "mayor",
+     "pos": [
+      0,
+      -45,
+      8
+     ],
+     "size": [
+      37.800000000000004,
+      37.800000000000004,
+      50.4
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 HOURS",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 4.0,
+     "sfx": "ding",
+     "pos": [
+      0,
+      -20,
+      40
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mom hid me in my bedroom.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "mom": [
+     6.5,
+     -2,
+     34
+    ],
+    "me": [
+     2,
+     -4,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      -3,
+      1
+     ],
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "walk",
+     "to": [
+      2.5,
+      4
+     ],
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "mom"
+     ],
+     "size": "wide",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Dad guarded the door, sparkling at nothing.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "dad": [
+     -3,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "sparkle",
+     "at": "w4",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Grandma baked cookies, because that's what she does when she's scared.",
+   "set": "dining_room",
+   "look": "interior",
+   "place": {
+    "grandma": [
+     0,
+     0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "on": "dining_table"
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "item": "cookie",
+     "at": "w1",
+     "until": "w10"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "worried",
+     "at": "w6"
+    }
+   ],
+   "not_shown": {
+    "baked": "the cookies are done: jar on the table, one in her hand"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "grandma",
+     "size": "close",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Two hours.",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     0,
+     3,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "mh",
+     "style": "mayorhead",
+     "at": [
+      0,
+      -45,
+      0
+     ],
+     "scale": 9.0,
+     "z": 8
+    }
+   ],
+   "frames": [
+    {
+     "name": "mayor",
+     "pos": [
+      0,
+      -45,
+      8
+     ],
+     "size": [
+      37.800000000000004,
+      37.800000000000004,
+      50.4
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 HOURS",
+     "show": 0,
+     "color": "#facc15",
+     "size": 4.0,
+     "sfx": "ding",
+     "pos": [
+      0,
+      -20,
+      40
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Lily flew in through the window.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "lily": [
+     9,
+     -6,
+     49
+    ],
+    "me": [
+     -3,
+     0,
+     -40
+    ]
+   },
+   "flying": {
+    "lily": 4
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "walk",
+     "to": [
+      2,
+      0
+     ],
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "land",
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "wide",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"I'm not leaving,\" she said.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "lily": [
+     2,
+     0,
+     30
+    ],
+    "me": [
+     -3,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "angry",
+     "at": 0,
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "One hour.",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     0,
+     3,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "mh",
+     "style": "mayorhead",
+     "at": [
+      0,
+      -45,
+      0
+     ],
+     "scale": 9.0,
+     "z": 8
+    }
+   ],
+   "frames": [
+    {
+     "name": "mayor",
+     "pos": [
+      0,
+      -45,
+      8
+     ],
+     "size": [
+      37.800000000000004,
+      37.800000000000004,
+      50.4
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 HOUR",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 4.0,
+     "sfx": "ding",
+     "pos": [
+      0,
+      -20,
+      40
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "At midnight, the floor started swallowing me.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "me": [
+     0,
+     1,
+     0
+    ],
+    "mom": [
+     -4,
+     2,
+     -50
+    ],
+    "dad": [
+     4,
+     2,
+     50
+    ],
+    "lily": [
+     2.6,
+     -1.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 1.4,
+     "at": "w4",
+     "dur": 0.8,
+     "slam": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "dad",
+     "do": "shock",
+     "face": "terror",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "me",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mom pulled. Dad pulled.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "me": [
+     0,
+     1,
+     0,
+     1.4
+    ],
+    "mom": [
+     -2.5,
+     1.6,
+     -70
+    ],
+    "dad": [
+     2.5,
+     1.6,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "worried",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "worried",
+     "at": "w2",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 2.2,
+     "at": "w3",
+     "dur": 0.6
+    }
+   ],
+   "contacts": [
+    [
+     "me",
+     "mom",
+     0,
+     "end"
+    ],
+    [
+     "me",
+     "dad",
+     0,
+     "end"
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "mom",
+      "dad"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Lily grabbed my hand, and she sank with me.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "me": [
+     0,
+     1,
+     0,
+     2.2
+    ],
+    "lily": [
+     2.6,
+     1.2,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "angry",
+     "at": "w1",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 8,
+     "at": "w6",
+     "dur": 0.9
+    },
+    {
+     "who": "lily",
+     "do": "sink",
+     "to": 8,
+     "at": "w6",
+     "dur": 0.9
+    }
+   ],
+   "contacts": [
+    [
+     "me",
+     "lily",
+     "w1",
+     "end"
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "lily"
+     ],
+     "size": "medium",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "me",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "We dropped through the ground and landed somewhere grey.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -4,
+     2,
+     -20
+    ],
+    "lily": [
+     4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "drop",
+     "height": 14,
+     "at": "w6"
+    },
+    {
+     "who": "lily",
+     "do": "drop",
+     "height": 14,
+     "at": "w6"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w6"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w6"
+    }
+   ],
+   "not_shown": {
+    "landed": "they drop out of the sky and slam into the floor"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "high"
+    },
+    {
+     "at": "w7",
+     "on": [
+      "me",
+      "lily"
+     ],
+     "size": "wide",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Flat. Empty.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -4,
+     2,
+     -20
+    ],
+    "lily": [
+     4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "get_up",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "get_up",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 20
+     },
+     "size": "wide",
+     "height": "high"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "No houses. No trees.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -4,
+     2,
+     -20
+    ],
+    "lily": [
+     4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "look",
+     "turn": 40,
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "look",
+     "turn": -40,
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "not_shown": {
+    "houses": "the point: there are none",
+    "trees": "the point: there are none"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "lily"
+     ],
+     "size": "medium",
+     "az": 30,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": [
+      "me",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": -40,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Just a giant sign.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -2,
+     2,
+     170
+    ],
+    "lily": [
+     2,
+     2,
+     -170
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -15
+     },
+     "size": "wide",
+     "height": "high"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Test Town. Experiment number forty two.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -4,
+     2,
+     -20
+    ],
+    "lily": [
+     4,
+     2,
+     20
+    ]
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -15
+     },
+     "size": "medium",
+     "height": "high"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Lily looked around and whispered, \"Where are we?\"",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -4,
+     2,
+     -20
+    ],
+    "lily": [
+     4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "look",
+     "turn": -45,
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "look",
+     "turn": 30,
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That's when I realized our town wasn't real. It was a simulation.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -4,
+     2,
+     -20
+    ],
+    "lily": [
+     4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "think",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": [
+      "me",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Every power, every rule, every person was a test.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -4,
+     2,
+     -20
+    ],
+    "lily": [
+     4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "terror",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -15
+     },
+     "size": "medium",
+     "height": "high"
+    },
+    {
+     "at": "w5",
+     "on": "me",
+     "size": "medium",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And the Mayor was the one running it.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -4,
+     2,
+     -20
+    ],
+    "lily": [
+     4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w2"
+    }
+   ],
+   "not_shown": {
+    "running": "running = in charge of the town, not a run"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "His giant face rose up over the grey.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -4,
+     2,
+     -20
+    ],
+    "lily": [
+     4,
+     2,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "mh",
+     "style": "mayorhead",
+     "at": [
+      0,
+      -40,
+      0
+     ],
+     "scale": 6.0,
+     "z_keys": [
+      [
+       0,
+       -40
+      ],
+      [
+       "w2",
+       -40
+      ],
+      [
+       "w6",
+       12
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "mayor",
+     "pos": [
+      0,
+      -40,
+      12
+     ],
+     "size": [
+      25.200000000000003,
+      25.200000000000003,
+      33.599999999999994
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "sfx",
+     "name": "rise",
+     "gain": 0.8,
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"You were never supposed to see this,\" it boomed.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -4,
+     2,
+     -20
+    ],
+    "lily": [
+     4,
+     2,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "mh",
+     "style": "mayorhead",
+     "at": [
+      0,
+      -40,
+      0
+     ],
+     "scale": 6.0,
+     "z": 12
+    }
+   ],
+   "frames": [
+    {
+     "name": "mayor",
+     "pos": [
+      0,
+      -40,
+      12
+     ],
+     "size": [
+      25.200000000000003,
+      25.200000000000003,
+      33.599999999999994
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:mayor",
+     "size": "medium",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Lily tried to fly. Nothing happened.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -4,
+     2,
+     -20
+    ],
+    "lily": [
+     4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "angry",
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "fly",
+     "h": 0.6,
+     "at": "w2",
+     "dur": 0.25
+    },
+    {
+     "who": "lily",
+     "do": "land",
+     "at": "w3",
+     "dur": 0.2
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "sad",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Powers don't work down here.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -4,
+     2,
+     -20
+    ],
+    "lily": [
+     4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But I never had a power, so I never needed one.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -4,
+     2,
+     -20
+    ],
+    "lily": [
+     4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "me",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I ran. The face chased me across the grey.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     -10,
+     -6,
+     -49
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "mh",
+     "style": "mayorhead",
+     "at": [
+      -40,
+      -40,
+      0
+     ],
+     "scale": 6.0,
+     "z": 12,
+     "walk": [
+      [
+       "w2",
+       10,
+       -36
+      ]
+     ],
+     "speed": 9.0
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "run",
+     "to": [
+      6,
+      8
+     ],
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It was fast, but it kept glitching.",
+   "set": "test_void",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "mh",
+     "style": "mayorhead",
+     "at": [
+      0,
+      -40,
+      0
+     ],
+     "scale": 6.0,
+     "z": 12,
+     "hide": "w4"
+    },
+    {
+     "id": "mg",
+     "style": "mayorhead:glitch",
+     "at": [
+      0,
+      -40,
+      0
+     ],
+     "scale": 6.0,
+     "z": 12,
+     "show": "w4",
+     "hide": "w5"
+    },
+    {
+     "id": "mh2",
+     "style": "mayorhead",
+     "at": [
+      0,
+      -40,
+      0
+     ],
+     "scale": 6.0,
+     "z": 12,
+     "show": "w5",
+     "hide": "w6"
+    },
+    {
+     "id": "mg2",
+     "style": "mayorhead:glitch",
+     "at": [
+      0,
+      -40,
+      0
+     ],
+     "scale": 6.0,
+     "z": 12,
+     "show": "w6"
+    }
+   ],
+   "frames": [
+    {
+     "name": "mayor",
+     "pos": [
+      0,
+      -40,
+      12
+     ],
+     "size": [
+      25.200000000000003,
+      25.200000000000003,
+      33.599999999999994
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.6
+    ],
+    [
+     "ui_pop",
+     "w6",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:mayor",
+     "size": "medium",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I ran straight to the big red button under the sign.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     12,
+     4,
+     141
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "run",
+     "to": [
+      1.9,
+      -8.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "turn",
+     "yaw": 90,
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "medium",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It said, \"End test.\"",
+   "set": "test_void",
+   "place": {
+    "me": [
+     1.9,
+     -8.6,
+     90
+    ]
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -8.6
+     },
+     "size": "close",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I pressed it as hard as I could.",
+   "set": "test_void",
+   "place": {
+    "me": [
+     1.9,
+     -8.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "angry",
+     "at": "w1",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "sfx",
+     "name": "thud",
+     "gain": 0.9,
+     "at": "w1+0.15"
+    },
+    {
+     "who": "me",
+     "do": "sparkle",
+     "on": "me",
+     "at": "w2",
+     "z": 3,
+     "pose": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "me",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Up in town, every power shut off at once.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     -5,
+     1,
+     20
+    ],
+    "gary": [
+     5,
+     1,
+     -20
+    ],
+    "jax": [
+     0,
+     3,
+     0
+    ]
+   },
+   "flying": {
+    "jax": 6
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "sfx",
+     "name": "thud",
+     "gain": 0.6,
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "gary",
+      "jax"
+     ],
+     "size": "wide",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Jax fell out of the sky into a bush.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     6,
+     -4,
+     0
+    ]
+   },
+   "flying": {
+    "jax": 8
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "land",
+     "at": "w1",
+     "dur": 0.5
+    },
+    {
+     "who": "jax",
+     "do": "fall",
+     "at": "w8",
+     "face": "dizzy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "bush",
+     "pos": [
+      6,
+      -6.5,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "prop:bush",
+     "size": "medium",
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia sneezed and stayed Mia.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Coach Gary jumped and went nowhere.",
+   "set": "school_front",
+   "place": {
+    "gary": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "sus",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "medium",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The Mayor's face flickered and vanished.",
+   "set": "town_sign",
+   "place": {
+    "me": [
+     0,
+     3,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "mh",
+     "style": "mayorhead",
+     "at": [
+      0,
+      -45,
+      0
+     ],
+     "scale": 9.0,
+     "z": 8,
+     "hide": "w3"
+    },
+    {
+     "id": "mg",
+     "style": "mayorhead:glitch",
+     "at": [
+      0,
+      -45,
+      0
+     ],
+     "scale": 9.0,
+     "z": 8,
+     "show": "w3",
+     "hide": "w4"
+    },
+    {
+     "id": "mh2",
+     "style": "mayorhead",
+     "at": [
+      0,
+      -45,
+      0
+     ],
+     "scale": 9.0,
+     "z": 8,
+     "show": "w4",
+     "hide": "w5"
+    },
+    {
+     "id": "mg2",
+     "style": "mayorhead:glitch",
+     "at": [
+      0,
+      -45,
+      0
+     ],
+     "scale": 9.0,
+     "z": 8,
+     "show": "w5",
+     "hide": "w5+0.3"
+    }
+   ],
+   "frames": [
+    {
+     "name": "mayor",
+     "pos": [
+      0,
+      -45,
+      8
+     ],
+     "size": [
+      37.800000000000004,
+      37.800000000000004,
+      50.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.6
+    ],
+    [
+     "ui_pop",
+     "w5",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w5+0.3",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Lily and I popped back up through my bedroom floor.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -2.3,
+     1,
+     0,
+     7
+    ],
+    "lily": [
+     2.3,
+     1,
+     0,
+     7
+    ],
+    "mom": [
+     6,
+     3,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pop",
+     "at": "w3"
+    },
+    {
+     "who": "lily",
+     "do": "pop",
+     "at": "w3+0.15"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "lily",
+      "mom"
+     ],
+     "size": "wide",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mom hugged us so hard my back cracked.",
+   "set": "bedroom",
+   "place": {
+    "mom": [
+     -1.2,
+     1,
+     -90
+    ],
+    "me": [
+     1.2,
+     1,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hug",
+     "to": "me",
+     "at": "w1",
+     "until": "w7"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "sfx",
+     "name": "punch_light",
+     "gain": 0.6,
+     "at": "w6"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "me"
+     ],
+     "size": "medium",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Now nobody has superpowers. Everybody walks to school.",
+   "set": "school_front",
+   "place": {
+    "me": [
+     -8,
+     -1,
+     -58
+    ],
+    "lily": [
+     -13,
+     4,
+     -58
+    ],
+    "mia": [
+     -3,
+     -6,
+     -58
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      3,
+      6
+     ],
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "walk",
+     "to": [
+      -2,
+      11
+     ],
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "walk",
+     "to": [
+      8,
+      1
+     ],
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    4,
+    1
+   ]
+  },
+  {
+   "text": "And Jax is still mad about it.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "angry",
+     "at": "w1",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "jax",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

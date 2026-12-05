@@ -19,13 +19,13 @@ def sign(text, show=0, hide=None, pos=None, over=None, color=YEL, size=1.0, sfx=
     return s
 
 
-def mayor(i="mh", at=(0, -62, 0), scale=6.0, glitch=False, **kw):
+def mayor(i="mh", at=(0, -45, 0), scale=9.0, glitch=False, **kw):
     d = {"id": i, "style": "mayorhead:glitch" if glitch else "mayorhead", "at": list(at), "scale": scale}
     d.update(kw)
     return d
 
 
-def mframe(at=(0, -62), z=10.0, scale=6.0):
+def mframe(at=(0, -45), z=8.0, scale=9.0):
     """invisible box around the floating head, for "prop:mayor" shots"""
     return {"name": "mayor", "pos": [at[0], at[1], z], "size": [4.2 * scale, 4.2 * scale, 5.6 * scale]}
 
@@ -34,15 +34,15 @@ ME = "me"
 B = []
 # 0 hook: In this town, everyone gets a superpower at ten, or gets deleted.
 B.append(dict(n=12, set="school_front",
-    place={"jax": [-6, 1, 20], "lily": [6, 1, -20], "theo": [0, -1, 0]},
+    place={"jax": [-6, 1, 20], "june": [6, 1, -20], "theo": [0, -1, 0]},
     do=[{"who": "jax", "do": "fly", "h": 6, "at": 0, "dur": 0.8},
-        {"who": "lily", "do": "fly", "h": 4, "at": "w2", "dur": 0.6},
-        {"who": "lily", "do": "face", "face": "joy", "at": 0}, {"who": "jax", "do": "face", "face": "smug", "at": 0},
+        {"who": "june", "do": "fly", "h": 4, "at": "w2", "dur": 0.6},
+        {"who": "june", "do": "face", "face": "joy", "at": 0}, {"who": "jax", "do": "face", "face": "smug", "at": 0},
         {"who": "theo", "do": "face", "face": "terror", "at": "w9"},
         {"who": "theo", "do": "sink", "to": 7, "dur": 0.7, "at": "w10", "slam": True},
         {"who": "jax", "do": "sparkle", "on": "jax", "z": 8, "at": "w6", "pose": False}],
     shots=[{"at": 0, "on": "jax", "size": "medium", "height": "ground", "az": 10},
-           {"at": "w4", "on": ["jax", "lily", "theo"], "size": "wide", "az": 0, "world_az": True},
+           {"at": "w4", "on": ["jax", "june", "theo"], "size": "medium", "az": 0, "world_az": True},
            ],
     life=[0, 0]))
 # 1 Jax flies to school every morning.
@@ -201,31 +201,31 @@ B.append(dict(n=12, set="dining_room",
 TS = {ME: [0, 3, 0], "mom": [-4, 4, 15], "dad": [4, 4, -15]}
 B.append(dict(n=10, set="town_sign",
     place=dict(TS),
-    turkeys=[mayor(z_keys=[[0, -40], ["w4", -40], ["w8", 6]])],
+    turkeys=[mayor(z_keys=[[0, -60], ["w4", -60], ["w8", 8]])],
     frames=[mframe()],
     do=[{"who": k, "do": "face", "face": "terror", "at": "w7"} for k in TS]
        + [{"who": ME, "do": "sfx", "name": "rise", "gain": 0.8, "at": "w4"}],
-    shots=[{"at": 0, "on": "prop:mayor", "size": "wide", "height": "chest"},
+    shots=[{"at": 0, "on": ME, "size": "wide", "height": "ground", "az": 0},
            {"at": "w8", "on": list(TS), "size": "medium", "az": 0, "world_az": True}],
     life=[0, 0]))
 # 24 "No power," it boomed. 25 "Midnight. 26 Or you're deleted."
 B.append(dict(n=8, set="town_sign",
     place=dict(TS),
-    turkeys=[mayor(z=6)],
-    frames=[mframe(z=6)],
+    turkeys=[mayor(z=8)],
+    frames=[mframe(z=8)],
     do=[{"who": ME, "do": "face", "face": "terror", "at": 0},
         {"who": ME, "do": "sfx", "name": "thud", "gain": 0.7, "at": "w2"}],
-    shots=[{"at": 0, "on": "prop:mayor", "size": "medium", "height": "chest"},
+    shots=[{"at": 0, "on": ME, "size": "wide", "height": "ground", "az": 0},
            {"at": "w5", "on": ME, "size": "close", "az": 0}],
     life=[0, 0]))
 # 27 A huge number lit up the sky. Three hours.
 B.append(dict(n=9, set="town_sign",
     place=dict(TS),
-    turkeys=[mayor(z=6)],
-    frames=[mframe(z=6)],
+    turkeys=[mayor(z=8)],
+    frames=[mframe(z=8)],
     signs=[sign("3 HOURS", "w1", pos=[0, -20, 40], size=4.0, sfx="ding")],
     do=[{"who": ME, "do": "face", "face": "shock", "at": "w2"}],
-    shots=[{"at": 0, "on": "prop:mayor", "size": "wide", "height": "chest"}],
+    shots=[{"at": 0, "on": ME, "size": "wide", "height": "ground", "az": 0}],
     life=[0, 0]))
 # 29 Mom hid me in my bedroom.
 B.append(dict(n=6, set="bedroom", look="night",
@@ -253,11 +253,11 @@ B.append(dict(n=11, set="dining_room", look="interior",
     life=[0, 0]))
 # 32 Two hours.
 B.append(dict(n=2, set="town_sign",
-    place={},
-    turkeys=[mayor(z=6)],
-    frames=[mframe(z=6)],
+    place={ME: [0, 3, 0]},
+    turkeys=[mayor(z=8)],
+    frames=[mframe(z=8)],
     signs=[sign("2 HOURS", 0, pos=[0, -20, 40], size=4.0, sfx="ding")],
-    shots=[{"at": 0, "on": "prop:mayor", "size": "wide", "height": "chest"}],
+    shots=[{"at": 0, "on": ME, "size": "wide", "height": "ground", "az": 0}],
     life=[0, 0]))
 # 33 Lily flew in through the window.
 B.append(dict(n=6, set="bedroom", look="night",
@@ -276,11 +276,11 @@ B.append(dict(n=5, set="bedroom", look="night",
     life=[0, 0]))
 # 35 One hour.
 B.append(dict(n=2, set="town_sign",
-    place={},
-    turkeys=[mayor(z=6)],
-    frames=[mframe(z=6)],
+    place={ME: [0, 3, 0]},
+    turkeys=[mayor(z=8)],
+    frames=[mframe(z=8)],
     signs=[sign("1 HOUR", 0, pos=[0, -20, 40], size=4.0, color="#ef4444", sfx="ding")],
-    shots=[{"at": 0, "on": "prop:mayor", "size": "wide", "height": "chest"}],
+    shots=[{"at": 0, "on": ME, "size": "wide", "height": "ground", "az": 0}],
     life=[0, 0]))
 # 36 At midnight, the floor started swallowing me.
 BR = {ME: [0, 1, 0], "mom": [-4, 2, -50], "dad": [4, 2, 50], "lily": [2.6, -1.5, 40]}
@@ -368,16 +368,16 @@ B.append(dict(n=8, set="test_void", place=dict(TV),
 # 53 His giant face rose up over the grey.
 VM = dict(at=(0, -40, 0))
 B.append(dict(n=8, set="test_void", place=dict(TV),
-    turkeys=[mayor(**VM, z_keys=[[0, -40], ["w2", -40], ["w6", 4]])],
-    frames=[mframe(at=(0, -40), z=4)],
+    turkeys=[mayor(**VM, scale=6.0, z_keys=[[0, -40], ["w2", -40], ["w6", 12]])],
+    frames=[mframe(at=(0, -40), z=12, scale=6.0)],
     do=[{"who": ME, "do": "face", "face": "terror", "at": "w5"}, {"who": "lily", "do": "face", "face": "terror", "at": "w5"},
         {"who": ME, "do": "sfx", "name": "rise", "gain": 0.8, "at": "w2"}],
     shots=[{"at": 0, "on": [ME, "lily"], "size": "wide", "height": "ground", "az": 0, "world_az": True}],
     life=[0, 0]))
 # 54 "You were never supposed to see this," it boomed.
 B.append(dict(n=9, set="test_void", place=dict(TV),
-    turkeys=[mayor(**VM, z=4)],
-    frames=[mframe(at=(0, -40), z=4)],
+    turkeys=[mayor(**VM, scale=6.0, z=12)],
+    frames=[mframe(at=(0, -40), z=12, scale=6.0)],
     shots=[{"at": 0, "on": "prop:mayor", "size": "medium", "height": "chest"}],
     life=[0, 0]))
 # 55 Lily tried to fly. 56 Nothing happened.
@@ -402,17 +402,17 @@ B.append(dict(n=11, set="test_void", place=dict(TV),
 # 59 I ran. 60 The face chased me across the grey.
 B.append(dict(n=9, set="test_void",
     place={ME: [-10, -6, 0]},
-    turkeys=[mayor(at=(-40, -40, 0), z=4, walk=[["w2", 10, -36]], speed=9.0)],
+    turkeys=[mayor(at=(-40, -40, 0), scale=6.0, z=12, walk=[["w2", 10, -36]], speed=9.0)],
     do=[{"who": ME, "do": "run", "to": [6, 8], "at": 0}, {"who": ME, "do": "face", "face": "terror", "at": 0}],
     shots=[{"at": 0, "on": ME, "size": "wide", "az": 0, "follow": True}],
     life=[0, 0]))
 # 61 It was fast, but it kept glitching.
 B.append(dict(n=7, set="test_void", place={},
-    turkeys=[mayor(at=(0, -40, 0), z=4, hide="w4"),
-             mayor("mg", at=(0, -40, 0), z=4, glitch=True, show="w4", hide="w5"),
-             mayor("mh2", at=(0, -40, 0), z=4, show="w5", hide="w6"),
-             mayor("mg2", at=(0, -40, 0), z=4, glitch=True, show="w6")],
-    frames=[mframe(at=(0, -40), z=4)],
+    turkeys=[mayor(at=(0, -40, 0), scale=6.0, z=12, hide="w4"),
+             mayor("mg", at=(0, -40, 0), scale=6.0, z=12, glitch=True, show="w4", hide="w5"),
+             mayor("mh2", at=(0, -40, 0), scale=6.0, z=12, show="w5", hide="w6"),
+             mayor("mg2", at=(0, -40, 0), scale=6.0, z=12, glitch=True, show="w6")],
+    frames=[mframe(at=(0, -40), z=12, scale=6.0)],
     sfx=[["ui_pop", "w4", 0.6], ["ui_pop", "w6", 0.6]],
     shots=[{"at": 0, "on": "prop:mayor", "size": "medium", "height": "chest"}],
     life=[0, 0]))
@@ -466,12 +466,12 @@ B.append(dict(n=6, set="school_front", place={"gary": [0, 2, 0]},
     shots=[{"at": 0, "on": "gary", "size": "medium", "az": 0}],
     life=[0, 0]))
 # 69 The Mayor's face flickered and vanished.
-B.append(dict(n=6, set="town_sign", place={},
-    turkeys=[mayor(z=6, hide="w3"), mayor("mg", z=6, glitch=True, show="w3", hide="w4"),
-             mayor("mh2", z=6, show="w4", hide="w5"), mayor("mg2", z=6, glitch=True, show="w5", hide="w5+0.3")],
-    frames=[mframe(z=6)],
+B.append(dict(n=6, set="town_sign", place={ME: [0, 3, 0]},
+    turkeys=[mayor(z=8, hide="w3"), mayor("mg", z=8, glitch=True, show="w3", hide="w4"),
+             mayor("mh2", z=8, show="w4", hide="w5"), mayor("mg2", z=8, glitch=True, show="w5", hide="w5+0.3")],
+    frames=[mframe(z=8)],
     sfx=[["ui_pop", "w3", 0.6], ["ui_pop", "w5", 0.6], ["sparkle", "w5+0.3", 0.8]],
-    shots=[{"at": 0, "on": "prop:mayor", "size": "wide", "height": "chest"}],
+    shots=[{"at": 0, "on": ME, "size": "wide", "height": "ground", "az": 0}],
     life=[0, 0]))
 # 70 Lily and I popped back up through my bedroom floor.
 B.append(dict(n=10, set="bedroom",
@@ -523,8 +523,8 @@ for b in B:
         for k, dpt in b.pop("sink").items():
             b["place"][k] = list(b["place"][k][:3]) + [dpt]
     beats.append(b)
-plan = {"cast": {"me": "red", "lily": "lily", "jax": "jax", "mia": "mia", "grandma": "grandma", "gary": "gary",
-                 "dad": "dad", "mom": "mom", "theo": "theo"},
+plan = {"cast": {"me": "red", "lily": "lily", "jax": "jax", "mia": "mia", "grandma": "grandma", "gary": "coach",
+                 "dad": "dad", "mom": "mom", "theo": "finn", "june": "june"},
         "beats": beats}
 json.dump(plan, open(os.path.join(CLIP, "plan.json"), "w"), indent=1)
 print(len(beats), "beats")
