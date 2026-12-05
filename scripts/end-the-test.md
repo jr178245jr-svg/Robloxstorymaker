@@ -25,3 +25,11 @@ In this town, everyone gets a superpower at ten, or gets deleted. Jax flies to s
 | big red "End test" button | button | baseplate | press | TO BUILD (button prop) |
 | powers shut off | bush | school_front | Jax falls, Mia stays, Mayor vanishes | yes |
 | ending: everyone walks to school | - | school_front | walk | yes |
+
+## Posting
+
+**Title:** In this town, everyone gets a superpower at ten... but it's all a TEST 😳 #shorts
+
+**Caption:** Turn ten with no power and the floor eats you. I was the last kid without one... then I found out the whole town was Experiment #42 🧪 Wait for the button 👀 What power would YOU want? 👇
+
+**Hashtags:** #shorts #roblox #inthistown #robloxstory #robloxedit #storytime #superpowers #simulation #plottwist #fyp
