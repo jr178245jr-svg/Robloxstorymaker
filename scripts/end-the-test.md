@@ -28,8 +28,8 @@ In this town, everyone gets a superpower at ten, or gets deleted. Jax flies to s
 
 ## Posting
 
-**Title:** In this town, everyone gets a superpower at ten... but it's all a TEST 😳 #shorts
+**Title:** In this town, everyone gets a superpower at ten... except me 😳 #shorts
 
-**Caption:** Turn ten with no power and the floor eats you. I was the last kid without one... then I found out the whole town was Experiment #42 🧪 Wait for the button 👀 What power would YOU want? 👇
+**Caption:** Turn ten with no power and the floor eats you. Tomorrow is my birthday, and I still can't do anything 😬 Wait for the ending 👀 What power would YOU want? 👇
 
-**Hashtags:** #shorts #roblox #inthistown #robloxstory #robloxedit #storytime #superpowers #simulation #plottwist #fyp
+**Hashtags:** #shorts #roblox #inthistown #robloxstory #robloxedit #storytime #superpowers #plottwist #fyp
