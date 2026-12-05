@@ -10,6 +10,9 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   wishbug     the Wishbug: a scary shadow bug rearing out of the sand, four glowing red eyes, a huge jagged grin,
               horns, back spikes and raised claws; use scale 3.5-4.5
   rat         a grey cartoon rat: big pink round ears, long pink tail, buck teeth, whiskers (scale 0.6-0.8)
+  mayorhead   the Mayor's giant floating face (end_the_test): blocky head, top hat, glowing screen eyes, mustache,
+              grin; "mayorhead:glitch" adds broken-screen colour bars and red eyes. About 5.5 tall at scale 1: use
+              scale 5-8 and lift it with "z" so it hangs in the sky
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
@@ -19,7 +22,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "rat", "wishbug", "gatekeeper")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "rat", "wishbug", "gatekeeper", "mayorhead")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -202,6 +205,34 @@ def rat(k, fur="#8b8f99"):
               rot=(-25 + 12 * i, 0, 15 * math.sin(i * 1.3)), bevel=0.06)
 
 
+def mayorhead(k, glitch=False):
+    """End the Test (2026-12-05): the Mayor's giant face in the sky. It is the simulation's operator, so the eyes are
+    glowing screen bars. Base at z 0 (bottom of the collar), faces +y, about 5.5 tall and 3.8 wide at scale 1."""
+    skin, hat, band = "#f2c98f", "#111318", "#b91c1c"
+    eye = "#ff3030" if glitch else "#38e8ff"
+    k.box((3.0, 2.2, 0.5), (0, 0, 0.25), "#f8fafc", bevel=0.12)                                # white collar
+    k.box((0.5, 0.2, 0.9), (0, 1.12, 0.4), band, rot=(0, 45, 0), bevel=0.05)                   # bow tie knot
+    for sx in (-1, 1):
+        k.box((0.9, 0.2, 0.7), (sx * 0.55, 1.12, 0.4), band, rot=(0, sx * 15, 0), bevel=0.08)
+    k.cyl(1.85, 3.1, (0, 0, 2.05), skin, sides=32, bevel=0.25)                                 # Roblox head
+    k.cyl(2.45, 0.22, (0, 0, 3.66), hat, sides=32, bevel=0.05)                                 # hat brim
+    k.cyl(1.55, 2.0, (0, 0, 4.7), hat, sides=32, bevel=0.08)                                   # top hat
+    k.cyl(1.58, 0.42, (0, 0, 3.98), band, sides=32, bevel=0.02)                                # hat band
+    for sx in (-1, 1):
+        k.box((0.95, 0.3, 0.42), (sx * 0.7, 1.72, 2.75), eye, emit=7.0, rough=0.3, bevel=0.06)   # screen eyes
+        k.box((1.15, 0.3, 0.22), (sx * 0.72, 1.74, 3.2), hat, rot=(0, sx * -18, 0), bevel=0.05)  # angry brows
+        k.box((0.95, 0.35, 0.3), (sx * 0.5, 1.8, 1.85), "#2a1a12", rot=(0, sx * 14, 0), bevel=0.1)  # mustache
+    k.box((0.42, 0.45, 0.55), (0, 1.95, 2.25), "#e0b37a", bevel=0.12)                          # nose
+    k.box((1.7, 0.2, 0.55), (0, 1.75, 1.3), "#2b0d0d", bevel=0.08)                             # wide mouth
+    for i in range(6):
+        k.box((0.22, 0.12, 0.2), (-0.62 + i * 0.25, 1.86, 1.48), "#f8fafc", bevel=0.02)        # teeth
+    if glitch:                                                                                 # broken-screen bars
+        for (z, dx, c, w) in ((0.9, 0.5, "#ff2bd6", 4.6), (2.35, -0.6, "#22f0ff", 5.2), (2.95, 0.4, "#ff2bd6", 3.4),
+                              (3.9, -0.3, "#a3ff12", 4.2), (5.2, 0.7, "#22f0ff", 2.8)):
+            k.box((w, 0.25, 0.28), (dx, 1.95, z), c, emit=6.0, rough=0.4, bevel=0.0)
+        k.box((1.6, 0.3, 1.2), (1.0, 1.9, 2.2), "#0b0b10", bevel=0.0)                          # a missing chunk
+
+
 def gatekeeper(k, pose="down", red=False):
     """The maze's Gatekeeper (2026-11-20): a hunched stone giant, mossy, heavy brow, glowing eyes (cyan, or red when
     it hunts), a big nose (it sniffs) and arms so long the fists hang by its ankles. Kid-sized like the other
@@ -272,6 +303,8 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         rat(k)
     elif style == "wishbug":
         wishbug(k)
+    elif style == "mayorhead":
+        mayorhead(k, glitch=(arg == "glitch"))
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)

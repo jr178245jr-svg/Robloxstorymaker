@@ -1,0 +1,10 @@
+{
+  "use": "the empty grey test world under the town: flat grey grid floor, fog, a giant TEST TOWN / EXPERIMENT 42 sign and the red END TEST button (end_the_test)",
+  "look": "void",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-18, -6, 18, 12],
+  "regions": [],
+  "lanes": [[-70, 6, 70, 6]],
+  "spots": []
+}

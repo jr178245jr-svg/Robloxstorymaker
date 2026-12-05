@@ -89,6 +89,15 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
     ambient=dict(color="#b48ad8", strength=0.55),
     sky=[(0.0, "#ffcf8a"), (0.05, "#ff9a62"), (0.2, "#e2607a"), (0.55, "#6a4aa8"), (1.0, "#2d2a6e")],
     clouds=[(0.5, "#d9879a"), (0.75, "#ffd2a8")])
+LOOKS["void"] = dict(          # the empty grey test world under the town (end_the_test): flat light, grey fog
+    exposure=0.1, sat=0.85, contrast=0.08, lift=(0.0, 0.0, 0.01),
+    bloom=0.55, bloom_threshold=0.85, bloom_size=0.6,
+    haze=dict(color="#7d828c", start=25.0, scale=90.0, max=0.92),
+    dof=((18.0, 0.0), (10.0, 3.0), (5.5, 6.0)),
+    sun=dict(energy=2.2, elev=65.0, az=-30.0, color="#f1f5ff", angle=6.0),
+    ambient=dict(color="#c9ced8", strength=0.7),
+    sky=[(0.0, "#8a8f98"), (0.3, "#6f747d"), (1.0, "#3a3e46")],
+    clouds=[(0.5, "#7c818a"), (0.75, "#8d929b")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",

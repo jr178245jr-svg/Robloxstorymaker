@@ -30,6 +30,7 @@ Verbs: walk run scurry carry (to [x,y], "stop": false keeps walking), fall (face
 drop (height: falls out of the sky, impact at "at"), sink (to/by, slam), pop (out of the floor), slide (dist, after a fall), backwards (dist, dur), get_up,
 help_up (target), jump (dx, dy, height), hop, pose (pose, face), look (turn, nod), nod, shock, wave (side),
 point (xy), face (face), turn (yaw), alive (until), hide, show, sfx (name, gain), hold (item), sit (on), stand,
+sparkle (on, z, n: magic sparkles from the hands or on a person),
 lie, sleep (on: bed), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
 Actors with no actions in a beat stay alive (breathing). Shots: omitted -> automatic coverage (a cut every
 <= 2.2 s, size/angle variety, follow on walkers, a low kick shot on every fall, a punch on reactions).
@@ -749,6 +750,16 @@ def build_beat(plan, i):
             fly_to(a, t, 0.0, d.get("dur", 0.45))
         elif verb == "hide":
             a.show(t, False)
+        elif verb == "sparkle":                      # {"on": "red" (default: who), "z": 3.5, "n": 5}: magic sparkles
+            tg = actors.get(d.get("on"), a)          #   from the hands / on a person (a power, a spell)
+            if d.get("pose", True):
+                A.pose(a, t - 0.15, {"rarm.swing": 92, "larm.swing": 92, "arms.raise": (-6, -6)}, face=d.get("face"))
+            px, py = tg.value("root.x", t), tg.value("root.y", t)
+            if tg is a:                              # from his own hands: a little in front of him
+                yaw = math.radians(a.value("root.yaw", t))
+                px, py = px - math.sin(yaw) * 1.6, py + math.cos(yaw) * 1.6
+            S.effect(t, "sparkle", pos=(px, py, d.get("z", 3.5)), n=d.get("n", 5), area=d.get("area", 1.4))
+            S.effect(t, "sfx", name="sparkle", gain=d.get("gain", 0.6))
         elif verb == "vanish":                       # gone forever: poof of sparkles and the person disappears
             a.show(t, False)
             S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t), 2.5), n=6, area=1.6)
